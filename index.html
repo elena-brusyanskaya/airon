@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101318">
+  <title>AIRON — Your jet awaits</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/media/favicon.svg">
+  <link rel="preload" href="assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=confirmation-type">
+  <script type="module" src="scroll.js?v=menu-anchors"></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="pc24-tone" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <!-- Cool the gallery midtones while keeping the paint highlights neutral. -->
+        <feComponentTransfer>
+          <feFuncR type="table" tableValues="0 .125 .25 .375 .50 .615 .726 .85 1"/>
+          <feFuncG type="table" tableValues="0 .125 .25 .375 .50 .62 .742 .872 1"/>
+          <feFuncB type="table" tableValues="0 .125 .25 .375 .50 .637 .777 .898 1"/>
+        </feComponentTransfer>
+      </filter>
+      <!-- Match the Pets image fill in Figma 1158:11334, including its exposure curve. -->
+      <filter id="pets-tone" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <feColorMatrix type="saturate" values=".85"/>
+        <feComponentTransfer>
+          <feFuncR type="table" tableValues=".028 .122 .224 .321 .417 .502 .581 .648 .710 .766 .810 .852 .887 .915 .944 .967 .987"/>
+          <feFuncG type="table" tableValues=".034 .135 .239 .338 .431 .515 .595 .665 .728 .780 .824 .866 .897 .927 .954 .976 .995"/>
+          <feFuncB type="table" tableValues=".041 .150 .256 .356 .450 .535 .612 .682 .741 .790 .836 .873 .907 .938 .961 .982 1"/>
+        </feComponentTransfer>
+      </filter>
+      <!-- Match the exposure and cool white balance of Figma 1158:11314. -->
+      <filter id="comfort-tone" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+        <feColorMatrix type="saturate" values=".91"/>
+        <feComponentTransfer>
+          <feFuncR type="table" tableValues=".028 .051 .152 .247 .341 .427 .511 .586 .654 .710 .762 .809 .852 .891 .928 .965 1"/>
+          <feFuncG type="table" tableValues=".005 .109 .206 .301 .392 .476 .555 .625 .690 .747 .794 .846 .885 .920 .951 .978 1"/>
+          <feFuncB type="table" tableValues=".023 .134 .238 .332 .423 .507 .584 .650 .719 .772 .819 .861 .909 .941 .972 .990 1"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+  <header>
+    <a class="brand" href="#home" aria-label="Airon home"></a>
+    <span class="section-title"></span>
+    <span class="spec-heading" hidden>
+      <span class="spec-model"><span>PC</span><span class="model-dash">—</span><span>24</span></span>
+      <span class="secondary">Specifications</span>
+    </span>
+    <button class="switch" aria-controls="menu" aria-expanded="false" aria-haspopup="dialog">Menu<i></i></button>
+  </header>
+  <main>
+    <section id="home" class="cover hero">
+      <div class="film">
+        <img class="still" src="assets/media/hero-sm.webp" srcset="assets/media/hero-sm.webp 1440w, assets/media/hero.webp 3840w" sizes="max(100vw, 135svh)" alt="" decoding="async">
+        <video muted playsinline preload="auto" aria-hidden="true" src="assets/media/hero.mp4"></video>
+      </div>
+      <div class="cover-copy">
+        <div class="band">
+          <span>Airon</span>
+          <span class="loader" aria-hidden="true">0%</span>
+          <button class="book" aria-haspopup="dialog"><span>Book the flight</span></button>
+        </div>
+        <h1><span class="line">Your jet</span> <span class="line">Awaits</span></h1>
+      </div>
+    </section>
+    <section class="manifesto light">
+      <h2><span class="line">The world</span> <span class="line">Is yours</span></h2>
+      <p><span>The world opens up differently when you set the pace. We arrange private flights that bring your plans within reach. Each aircraft is selected to suit your route and occasion.</span></p>
+      <div class="world-rule" aria-hidden="true"></div>
+    </section>
+    <section class="orbit" aria-label="Airon in numbers">
+      <div class="stage">
+        <div class="night">
+          <img class="fallback" src="assets/media/orbit-sm.webp?v=d07edef0" srcset="assets/media/orbit-sm.webp?v=d07edef0 1440w, assets/media/orbit.webp?v=cb3c3643 3840w" sizes="max(100vw, 135svh)" alt="Pilatus PC-24 in the dark studio" decoding="async" loading="lazy">
+          <canvas aria-label="PC-24 interactive view"></canvas>
+          <dl class="facts">
+            <div class="active"><dt><span>Years of experience</span></dt><dd><span>12+</span></dd></div>
+            <div><dt><span>Flights arranged</span></dt><dd><span>2,500+</span></dd></div>
+            <div><dt><span>Countries served</span></dt><dd><span>80+</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section id="jets" class="specs light">
+      <div class="stage">
+        <article class="profile active">
+          <div class="window">
+            <img class="studio" src="assets/media/pc24-gallery-4k.webp" width="3840" height="2160" alt="Pilatus PC-24 in the light studio" decoding="async" loading="lazy">
+          </div>
+          <h2><span><b>P</b><b>C</b></span><small>The super<br>versatile<br>jet</small><span>24</span></h2>
+        </article>
+        <article>
+          <div class="window"><img class="" src="assets/media/steps-sm.webp" srcset="assets/media/steps-sm.webp 1440w, assets/media/steps.webp 3840w" sizes="max(100vw, 135svh)" alt="Boarding stairs from above" decoding="async" loading="lazy"></div>
+          <h3><span><span>Passenger capacity</span></span> <strong><span>Up to 8</span></strong></h3>
+        </article>
+        <article class="baggage">
+          <div class="window">
+            <div class="cargo-scene" role="img" aria-label="Rear baggage compartment shown empty, then with luggage and golf clubs, boxes and a mountain bike">
+              <img src="assets/media/cargo-empty-sm.webp?v=8" srcset="assets/media/cargo-empty-sm.webp?v=8 1440w, assets/media/cargo-empty.webp?v=8 3840w" sizes="(max-width: 1023px) 100vw, (orientation: portrait) 100vw, max(50vw, 100svh)" alt="" loading="lazy">
+              <div class="cargo-loads">
+                <img src="assets/media/cargo-golf-sm.webp?v=5" srcset="assets/media/cargo-golf-sm.webp?v=5 1440w, assets/media/cargo-golf.webp?v=5 3840w" sizes="(max-width: 1023px) 100vw, (orientation: portrait) 100vw, max(50vw, 100svh)" alt="" loading="lazy">
+                <img src="assets/media/cargo-boxes-sm.webp?v=7" srcset="assets/media/cargo-boxes-sm.webp?v=7 1440w, assets/media/cargo-boxes.webp?v=7 3840w" sizes="(max-width: 1023px) 100vw, (orientation: portrait) 100vw, max(50vw, 100svh)" alt="" loading="lazy">
+                <img src="assets/media/cargo-bicycle-sm.webp?v=11" srcset="assets/media/cargo-bicycle-sm.webp?v=11 1440w, assets/media/cargo-bicycle.webp?v=11 3840w" sizes="(max-width: 1023px) 100vw, (orientation: portrait) 100vw, max(50vw, 100svh)" alt="" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <h3><span><span>Baggage compartment</span></span> <strong><span>2.50 m³</span></strong></h3>
+        </article>
+      </div>
+    </section>
+    <section class="cabin light" aria-label="Cabin dimensions">
+      <div class="stage">
+        <article class="active">
+          <div class="window"><img class="" src="assets/media/galley-sm.webp" srcset="assets/media/galley-sm.webp 1080w, assets/media/galley.webp 2880w" sizes="(max-width: 600px) 50vw, 45vw" alt="Cabin galley" decoding="async" loading="lazy"></div>
+          <h3><span><span>Cabin length</span></span> <strong><span>7.01 m</span></strong></h3>
+          <div class="window"><img class="" src="assets/media/cabin-sm.webp" srcset="assets/media/cabin-sm.webp 1080w, assets/media/cabin.webp 2880w" sizes="(max-width: 600px) 50vw, 45vw" alt="Club seating inside the PC-24" decoding="async" loading="lazy"></div>
+        </article>
+        <article>
+          <div class="window"><img class="" src="assets/media/divan-sm.webp" srcset="assets/media/divan-sm.webp 1080w, assets/media/divan.webp 2880w" sizes="(max-width: 600px) 50vw, 45vw" alt="Leather divan" decoding="async" loading="lazy"></div>
+          <h3><span><span>Cabin width</span></span> <strong><span>1.69 m</span></strong></h3>
+          <div class="window"><img class="" src="assets/media/window-sm.webp" srcset="assets/media/window-sm.webp 1080w, assets/media/window.webp 2880w" sizes="(max-width: 600px) 50vw, 45vw" alt="Cabin window and table" decoding="async" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+    <section id="comfort">
+      <div class="intro">
+        <div class="stage">
+          <div class="mask photo"><img class="" src="assets/media/guest-sm.webp" srcset="assets/media/guest-sm.webp 1440w, assets/media/guest.webp 3840w" sizes="max(100vw, 135svh)" alt="Passenger working by the window" decoding="async" loading="lazy"></div>
+          <div class="caption">
+            <h2><span class="line">Comfort</span> <span class="line">& Amenities</span></h2>
+            <p>Plush leather seating, high-speed Wi-Fi, gourmet dining and attentive cabin service. Every detail is arranged so you arrive refreshed.</p>
+          </div>
+        </div>
+      </div>
+      <article class="transfer">
+        <div class="transfer-scene">
+          <div class="photo"><img src="assets/media/car-sm.webp" srcset="assets/media/car-sm.webp 1440w, assets/media/car.webp 3840w" sizes="max(100vw, 135svh)" alt="Chauffeur waiting by an open car door" decoding="async" loading="lazy"></div>
+        </div>
+        <div class="caption">
+          <h3><span class="line">Transfer</span></h3>
+          <p>Door-to-door service with a private car waiting on the tarmac. Step off your jet and straight into your ride, with no terminals and no waiting.</p>
+        </div>
+      </article>
+      <div class="services">
+        <div class="service-stage light">
+          <article class="dining">
+            <div class="photo"><img class="" src="assets/media/dining-sm.webp" srcset="assets/media/dining-sm.webp 1440w, assets/media/dining.webp 3840w" sizes="max(100vw, 135svh)" alt="A meal served by the cabin window" decoding="async" loading="lazy"></div>
+            <div class="caption">
+              <h3><span class="line">Dining</span></h3>
+              <p>Gourmet meals and premium beverages, prepared fresh and tailored to your tastes. Just tell us your preferences, and we'll handle the rest.</p>
+            </div>
+          </article>
+          <article class="pets">
+            <div class="photo"><img src="assets/media/pet-chocolate-sm.webp" srcset="assets/media/pet-chocolate-sm.webp 1440w, assets/media/pet-chocolate.webp 3840w" sizes="max(100vw, 135svh)" alt="Brown poodle resting on a leather seat" decoding="async" loading="lazy"></div>
+            <div class="caption">
+              <h3><span class="line">Pets</span></h3>
+              <p>Your pet flies with you in the cabin, not in cargo. Enjoy a calm, private space where your companion stays by your side from takeoff to landing.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="geography">
+      <div class="intro">
+        <div class="stage">
+          <div class="mask photo"><img class="" src="assets/media/river-sm.webp" srcset="assets/media/river-sm.webp 1440w, assets/media/river.webp 3840w" sizes="max(100vw, 135svh)" alt="Glacial rivers in the Icelandic highlands" decoding="async" loading="lazy"></div>
+          <div class="caption">
+            <h2><span class="line">Geography</span></h2>
+            <p>Fly from Chicago to major business and leisure destinations across North America, Europe and beyond. Access to thousands of airports, including those commercial airlines can't reach.</p>
+          </div>
+        </div>
+      </div>
+      <div class="gallery">
+        <img class="whale" src="assets/media/whale-sm.webp" srcset="assets/media/whale-sm.webp 1080w, assets/media/whale.webp 2160w" sizes="(max-width: 600px) 50vw, 45vw" alt="Breaching whale" decoding="async" loading="lazy">
+        <img class="rice" src="assets/media/rice-sm.webp" srcset="assets/media/rice-sm.webp 1440w, assets/media/rice.webp 3840w" sizes="max(100vw, 135svh)" alt="Rice terraces in China" decoding="async" loading="lazy">
+      </div>
+      <div class="labels">
+        <span class="line">Iceland</span>
+        <span class="line">Australia</span>
+        <span class="line">China</span>
+      </div>
+    </section>
+    <section class="worldwide">
+      <div class="destination-stage">
+        <h2><span>Your destination</span> <span>Anywhere</span> <span>in the world</span></h2>
+        <div class="place-field">
+            <ul class="place-labels" aria-label="Cities and countries">
+              <li data-lat="61" data-lon="-150">Anchorage</li>
+              <li class="hub" data-lat="49" data-lon="-123">Vancouver</li>
+              <li class="hub" data-lat="42" data-lon="-88">Chicago</li>
+              <li data-lat="38" data-lon="-122">San Francisco</li>
+              <li data-lat="26" data-lon="-100">Monterrey</li>
+              <li data-lat="23" data-lon="-82">Havana</li>
+              <li data-lat="10" data-lon="-84">San José</li>
+              <li data-lat="0" data-lon="-78">Quito</li>
+              <li data-lat="-12" data-lon="-77">Lima</li>
+              <li class="hub" data-lat="-33" data-lon="-71">Santiago</li>
+              <li data-lat="-35" data-lon="-58">Buenos Aires</li>
+              <li data-lat="-8" data-lon="-35">Recife</li>
+              <li data-lat="-3" data-lon="-60">Manaus</li>
+              <li data-lat="-33" data-lon="-56">Uruguay</li>
+              <li data-lat="68" data-lon="-43">Greenland</li>
+              <li data-lat="65" data-lon="-19">Iceland</li>
+              <li data-lat="32" data-lon="-65">Bermuda</li>
+              <li data-lat="16" data-lon="-24">Cape Verde</li>
+              <li class="hub" data-lat="60" data-lon="11">Oslo</li>
+              <li data-lat="56" data-lon="-3">Edinburgh</li>
+              <li data-lat="41" data-lon="-9">Porto</li>
+              <li data-lat="37" data-lon="-6">Seville</li>
+              <li data-lat="56" data-lon="13">Copenhagen</li>
+              <li data-lat="48" data-lon="16">Vienna</li>
+              <li data-lat="38" data-lon="24">Athens</li>
+              <li data-lat="60" data-lon="25">Helsinki</li>
+              <li data-lat="59" data-lon="25">Tallinn</li>
+              <li data-lat="44" data-lon="26">Bucharest</li>
+              <li data-lat="39" data-lon="35">Türkiye</li>
+              <li data-lat="37" data-lon="10">Tunis</li>
+              <li data-lat="15" data-lon="-17">Dakar</li>
+              <li data-lat="6" data-lon="0">Accra</li>
+              <li data-lat="0" data-lon="38">Kenya</li>
+              <li data-lat="-23" data-lon="17">Namibia</li>
+              <li class="hub" data-lat="-34" data-lon="18">Cape Town</li>
+              <li data-lat="-20" data-lon="58">Mauritius</li>
+              <li data-lat="30" data-lon="31">Cairo</li>
+              <li class="hub" data-lat="24" data-lon="58">Muscat</li>
+              <li data-lat="41" data-lon="69">Tashkent</li>
+              <li data-lat="7" data-lon="80">Colombo</li>
+              <li data-lat="28" data-lon="84">Nepal</li>
+              <li data-lat="47" data-lon="103">Mongolia</li>
+              <li data-lat="21" data-lon="106">Hanoi</li>
+              <li data-lat="14" data-lon="101">Bangkok</li>
+              <li data-lat="1" data-lon="104">Singapore</li>
+              <li data-lat="-8" data-lon="115">Bali</li>
+              <li class="hub" data-lat="38" data-lon="127">Seoul</li>
+              <li data-lat="35" data-lon="135">Osaka</li>
+              <li data-lat="25" data-lon="122">Taipei</li>
+              <li data-lat="15" data-lon="121">Manila</li>
+              <li data-lat="-32" data-lon="116">Perth</li>
+              <li data-lat="-12" data-lon="131">Darwin</li>
+              <li class="hub" data-lat="-34" data-lon="151">Sydney</li>
+              <li data-lat="-42" data-lon="147">Tasmania</li>
+              <li data-lat="-37" data-lon="175">Auckland</li>
+              <li data-lat="-18" data-lon="178">Fiji</li>
+            </ul>
+        </div>
+      </div>
+      <div class="cities"><span>Doha</span><span>London</span><span>New York</span><span>Milan</span><span>Miami</span><span>Dubai</span></div>
+    </section>
+    <section class="cover final">
+      <div class="stage">
+        <div class="film"><img class="" src="assets/media/alpine-sm.webp" srcset="assets/media/alpine-sm.webp 1440w, assets/media/alpine.webp 3840w" sizes="max(100vw, 135svh)" alt="A traveller walking towards the jet at an alpine airfield" decoding="async" loading="lazy"></div>
+        <div class="cover-copy">
+          <div class="band">
+            <span><span class="band-mask"><span>Airon</span></span></span>
+            <button class="book" aria-haspopup="dialog"><span class="band-mask"><span>Book the flight</span></span></button>
+          </div>
+          <h2><span class="line">Choose</span> <span class="line">Your jet</span></h2>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="menu" aria-label="Navigation">
+    <div class="menu-sheet">
+      <a class="brand" href="#home" aria-label="Airon home"></a><button class="switch close" type="button">Close<i></i></button>
+      <nav>
+        <a href="#home" data-image="hero">Home</a>
+        <a href="#jets" data-image="jet">Jets</a>
+        <a href="#comfort" data-image="guest">Comfort <span>&amp; Amenities</span></a>
+        <a href="#geography" data-image="river">Geography</a>
+      </nav>
+      <img class="preview" src="assets/media/hero-sm.webp" alt="">
+      <div class="contact-links">
+        <a href="mailto:hello@aironjets.com">Hello@AironJets.com</a>
+        <a href="tel:+971787880909">+971 78 788 0909</a>
+        <button class="book" aria-haspopup="dialog">Book the flight</button>
+      </div>
+      <div class="menu-picture" aria-hidden="true"></div>
+    </div>
+  </dialog>
+  <dialog id="contact" aria-labelledby="contact-title">
+    <div class="panel">
+      <button class="switch close" type="button">Close<i></i></button>
+      <form novalidate>
+        <h2 id="contact-title">Contact</h2>
+        <div class="fields">
+          <label class="field">Name<input type="text" name="name" required autocomplete="name" placeholder="Enter your name" maxlength="120" aria-describedby="text-error"><small id="text-error" aria-live="polite"></small></label>
+          <label class="field">Email<input type="email" name="email" required autocomplete="email" placeholder="example@email.com" maxlength="120" aria-describedby="email-error"><small id="email-error" aria-live="polite"></small></label>
+          <label class="field">Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="Number to contact" maxlength="120" aria-describedby="tel-error"><small id="tel-error" aria-live="polite"></small></label>
+        </div>
+        <div class="consent">
+          <input type="checkbox" id="agree" required aria-describedby="agree-error">
+          <span><label for="agree">By submitting, you agree to our </label><button type="button" class="privacy" aria-expanded="false" aria-controls="policy">Privacy Policy</button></span>
+          <small id="agree-error" aria-live="polite"></small>
+          <div hidden id="policy">This form opens a draft in your email app. Your name, email and phone number go to hello@aironjets.com only when you send that email. The site does not store your details.</div>
+        </div>
+        <button type="submit">Send</button>
+      </form>
+      <div class="confirmation" hidden>
+        <h2 id="confirmation-title" tabindex="-1" aria-describedby="confirmation-note"><span class="line">Thank you!</span></h2>
+        <p id="confirmation-note">We’ve received your request and will get back to you shortly.</p>
+        <button type="button" class="edit-request">Edit</button>
+      </div>
+    </div>
+    <span class="booking-line" aria-hidden="true" hidden></span>
+  </dialog>
+</body>
+</html>

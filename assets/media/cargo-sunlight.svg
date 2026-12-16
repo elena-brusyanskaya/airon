@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1440" width="1440" height="1440">
+  <defs>
+    <linearGradient id="falloff" gradientUnits="userSpaceOnUse" x1="927" y1="0" x2="1140" y2="0">
+      <stop stop-color="#fff7f2" stop-opacity=".15"/>
+      <stop offset=".42" stop-color="#fff7f2" stop-opacity=".13"/>
+      <stop offset=".64" stop-color="#fff7f2" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#fff7f2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="penumbra" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <clipPath id="lining">
+      <path d="M830 666H1064L1145 672V810H830Z"/>
+    </clipPath>
+  </defs>
+  <!-- Continue the stripe across the fabric and turn at the right wall. -->
+  <g clip-path="url(#lining)">
+    <path d="M835 629L1064 768L1145 718V654L1064 706L935 629Z"
+          fill="url(#falloff)" filter="url(#penumbra)"/>
+  </g>
+</svg>
