@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIRON — Private Aviation Website · Behance Preview</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{--project:min(1400px,100% - 290px);font:14px/1.4 "Helvetica Neue",Arial,sans-serif;color:#191919;background:#f9f9f9}
+button,input,select{font:inherit;color:inherit;border:0;background:none}
+button,select{cursor:pointer}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #0057ff;outline-offset:2px}
+svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}
+nav,.links,.tools,.head,.search,.round,.avatar,.pill,.mobile,.dialog-head{display:flex;align-items:center}
+nav{position:sticky;top:0;z-index:4;height:55px;padding:0 24px;background:white;border-bottom:1px solid #eaeaea;gap:26px;white-space:nowrap}
+.word{font:bold 22px Arial;letter-spacing:-1.1px;-webkit-text-stroke:.65px}
+.links{gap:22px;font-size:15px;font-weight:650;letter-spacing:-.35px}
+.links>*:last-child{border-left:1px solid #ddd;padding-left:19px}
+.links a:hover,.follow:hover{text-decoration:underline}
+.down{display:inline-block;width:7px;height:7px;transform:translateY(-3px) rotate(45deg);border:solid currentColor;border-width:0 1.6px 1.6px 0;margin-left:5px}
+.search{background:#fafafa;border:1px solid #ddd;flex:1 1 400px;height:33px;gap:9px;color:#636363;padding:0 13px;border-radius:20px;min-width:0;overflow:hidden}
+.search svg{color:#191919;width:17px}
+.tools{gap:12px;margin-left:auto;font-size:13px;font-weight:600}
+#measure{font-variant-numeric:tabular-nums;color:#555;font-size:12px}
+.pill{justify-content:center;border-radius:22px;background:#f5f8ff;color:#0057ff;border:1px solid #d9e4ff;height:33px;padding:0 17px;font-weight:600}
+.pill:hover{background:#e7efff}
+.format{position:relative}
+.format .pill{appearance:none;-webkit-appearance:none;background:linear-gradient(110deg,#0057ff,#4644fa);color:white;padding-right:32px;border:0}
+.format .down{position:absolute;right:15px;top:14px;color:white;pointer-events:none}
+.sheet{width:calc(var(--project));margin:auto}
+.head{height:82px;gap:10px}
+h1{font-size:16px;line-height:21px;letter-spacing:-.3px}
+.head p{line-height:20px}
+.follow{font-weight:600;font-size:13px}
+.avatar{border-radius:50%;width:40px;height:40px;justify-content:center;color:white;background:linear-gradient(145deg,#9ba3ae,#2a3038 65%,#121315);font-size:14px;letter-spacing:-.6px;font-weight:500;flex:none}
+aside{position:fixed;left:calc(50% + var(--project) / 2 + 8px);top:143px;width:78px;display:grid;gap:24px;text-align:center;font-size:11px;font-weight:bold;color:#535353}
+aside>*{display:grid;justify-items:center;gap:6px}
+aside>*:first-child{margin-bottom:7px}
+.round{width:45px;height:45px;border-radius:50%;background:white;color:#171717;justify-content:center;box-shadow:0 1px 5px #0000001a;position:relative}
+.round.avatar{background:linear-gradient(145deg,#9ba3ae,#2a3038 65%,#121315);color:white}
+.round.avatar:after{content:'+';position:absolute;right:-1px;bottom:0;background:#0057ff;border-radius:50%;height:15px;width:15px;font:600 14px/15px Arial}
+[aria-pressed=true] .avatar:after{content:'✓';font-size:10px}
+[data-save][aria-pressed=true] .round,[data-save].round[aria-pressed=true]{color:#0057ff;background:#eaf1ff}
+.blue{background:#0057ff;color:white}
+[aria-pressed=true] .blue{background:#151515}
+aside>*:hover .round,.mobile button:hover{box-shadow:0 1px 9px #0002;transform:translateY(-1px)}
+.mobile,.hamburger{display:none}
+main{background:#0b0b0d;overflow-anchor:none}
+figure{scroll-margin-top:55px}
+main img,main button,video{display:block;width:100%;height:auto}
+main img{cursor:zoom-in}
+main button{position:relative;margin:auto;line-height:0}
+main button:focus-visible{outline-color:white;outline-offset:-4px}
+.native main button{max-width:1280px}
+main button span{display:none;position:absolute;right:4%;bottom:10%;width:42px;aspect-ratio:1;border-radius:50%;background:#101318b5}
+main button span:after{content:'';position:absolute;inset:32% 29% 32% 38%;background:white;clip-path:polygon(0 0,100% 50%,0 100%)}
+main button.manual span{display:block}
+footer{background:#151515;color:white;text-align:center;padding:50px 14px 65px;display:grid;justify-items:center;gap:12px}
+footer .round{width:62px;height:62px}
+footer h2{font-size:20px}
+footer a{color:#bbb;font-size:13px}
+dialog{margin:auto;border:0;border-radius:16px;width:min(920px,95vw);max-height:88dvh;padding:0 20px 20px}
+dialog::backdrop{background:#000a}
+body:has(dialog[open]){overflow:hidden}
+.dialog-head{position:sticky;top:0;background:white;padding:16px 0;gap:12px}
+.dialog-head input{min-width:0;flex:1;background:#f4f4f4;border-radius:30px;padding:10px 16px}
+.close{font-size:24px;width:34px;line-height:34px;border-radius:50%;background:#eee}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:16px 12px}
+#grid button{text-align:left;font-size:12px;font-weight:600;align-self:start}
+#grid img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;display:block;border-radius:6px;margin-bottom:5px}
+#grid button:hover{color:#0057ff}
+#zoom{padding:0;border-radius:0;width:100%;max-width:none;background:transparent;max-height:100dvh;cursor:zoom-out}
+#zoom::backdrop{background:#111e}
+#zoom img{display:block;width:min(100%,2800px);margin:auto}
+#zoom button{position:fixed;right:20px;top:16px}
+#notice{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:9px 18px;color:white;background:#222;border-radius:25px;pointer-events:none;text-align:center;width:max-content;max-width:92vw}
+#notice:empty{display:none}
+@media(max-height:680px){aside{top:80px;gap:10px}}
+@media(max-height:530px){aside{display:none}}
+@media(max-width:1139px){body{--project:790px}.links{gap:14px}nav{gap:18px}}
+@media(max-width:1024px){body{--project:100%;background:white}aside,.links{display:none}.head{padding:0 20px}.mobile{display:flex;gap:10px;margin-left:auto}.mobile .round{width:34px;height:34px}.mobile svg{width:16px}.hamburger{display:flex}nav{gap:14px;padding:0 16px}}
+@media(max-width:800px){.search,.word span{display:none}.tools{gap:8px}.head{padding:0 14px}.head .follow,.head .dot{display:none}}
+@media(max-width:550px){.head h1{font-size:14px}.head p{font-size:12px}.head .avatar{width:33px;height:33px;font-size:12px}.mobile{gap:6px}.mobile button:first-child{display:none}.tools>.pill{display:none}nav{gap:10px;padding:0 12px}.format .pill{font-size:12px;padding-left:12px}#measure{font-size:11px}.head{gap:8px}.word{font-size:21px}}
+@media(max-width:385px){.mobile button:nth-child(2){display:none}.head .avatar{display:none}#measure{max-width:61px;white-space:normal;line-height:1.1;text-align:right}}
+</style>
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="save" viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h6l2 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z"/><path d="M12 10v7m-3.5-3.5h7"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></symbol>
+<symbol id="like" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 10h4v12H2zm6 0c3-3 4-5 4-9 3-1 5 2 4 7h4q3 0 2 4l-2 8q-.5 2-3 2H8z"/></symbol>
+</svg>
+<nav aria-label="Behance Preview">
+<button class="hamburger" data-index aria-label="Обзор проекта"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+<a class="word" href="#top" aria-label="Behance — в начало">Bē<span>hance</span></a>
+<div class="links"><button data-index>Explore</button><a href="https://www.behance.net/joblist" target="_blank" rel="noopener">Jobs</a><a href="https://www.behance.net/resources" target="_blank" rel="noopener">Resources <i class="down"></i></a><a href="https://www.behance.net/hire" target="_blank" rel="noopener">Hire <i class="down"></i></a></div>
+<button class="search" data-index><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg>Search…</button>
+<div class="tools"><output id="measure" title="Размер всего проекта в пикселях"></output>
+<div class="format"><select class="pill" aria-label="Режим просмотра видео"><option value="full">Встроенное видео</option><option value="native">Загрузка MP4</option></select><i class="down"></i></div>
+<button class="pill" data-index>Обзор</button></div>
+</nav>
+<div class="sheet">
+<header class="head">
+<div class="avatar">EB</div>
+<div><h1>AIRON — Private Aviation Website</h1><p>Elena Brusianskaia <span class="dot">·</span> <button class="follow" data-follow>Follow</button></p></div>
+<div class="mobile"><button class="round" data-save aria-label="Save"><svg><use href="#save"/></svg></button><button class="round" data-share aria-label="Share"><svg><use href="#share"/></svg></button><button data-like aria-label="Appreciate"><span class="round blue"><svg><use href="#like"/></svg></span></button></div>
+</header>
+<aside aria-label="Демонстрация панели Behance">
+<button data-follow><span class="round avatar">EB</span><span>Follow</span></button>
+<button data-info><span class="round"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>Message</button>
+<button data-index><span class="round"><svg viewBox="0 0 24 24" stroke="none"><path d="M12 2H9a3.4 3.4 0 1 0 0 6.8h3Z" fill="#f24e1e"/><path d="M12 2h3a3.4 3.4 0 1 1 0 6.8h-3Z" fill="#ff7262"/><path d="M12 8.8H9a3.4 3.4 0 1 0 0 6.8h3Z" fill="#a259ff"/><circle cx="15.4" cy="12.2" r="3.4" fill="#1abcfe"/><path d="M12 15.6H9a3.4 3.4 0 1 0 3 3.4Z" fill="#0acf83"/></svg></span>Tools</button>
+<button data-save><span class="round"><svg><use href="#save"/></svg></span>Save</button>
+<button data-share><span class="round"><svg><use href="#share"/></svg></span>Share</button>
+<button data-like><span class="round blue"><svg><use href="#like"/></svg></span>Appreciate</button>
+</aside>
+<main aria-label="AIRON">
+<!--case-->
+</main>
+<footer><button data-like aria-label="Appreciate"><span class="round blue"><svg><use href="#like"/></svg></span></button><h2>AIRON — Private Aviation Website</h2><p>Elena Brusianskaia</p><a href="#top">↑ &nbsp; Back to top</a></footer>
+</div>
+<dialog id="overview" aria-label="Обзор проекта"><div class="dialog-head"><input type="search" placeholder="Найти блок по названию или номеру" aria-label="Поиск по проекту"><button class="close" aria-label="Закрыть">×</button></div><div id="grid"></div><p hidden>Блок не найден</p></dialog>
+<dialog id="zoom" aria-label="Просмотр изображения"><img alt=""><button class="close" aria-label="Закрыть">×</button></dialog>
+<div id="notice" role="status"></div>
+<script>
+const project=document.querySelector('main'),mode=document.querySelector('select')
+const overview=document.querySelector('#overview'),zoom=document.querySelector('#zoom'),grid=document.querySelector('#grid'),search=overview.querySelector('input')
+const sizes=()=>document.querySelector('#measure').textContent=project.offsetWidth+' × '+project.offsetHeight+' px'
+new ResizeObserver(sizes).observe(project)
+let timer
+function notice(message){
+ const el=document.querySelector('#notice')
+ clearTimeout(timer)
+ el.textContent=message
+ timer=setTimeout(()=>el.textContent='',3000)
+}
+mode.onchange=()=>{
+ const middle=innerHeight/2
+ const panel=panels.find(f=>f.getBoundingClientRect().bottom>=middle)
+ const rect=panel?.getBoundingClientRect()
+ document.body.classList.toggle('native',mode.value==='native')
+ if(panel&&scrollY>100){
+   const next=panel.getBoundingClientRect()
+   scrollBy(0,next.top+(middle-rect.top)*next.height/rect.height-middle)
+ }
+ const videoWidth=project.querySelector('video').offsetWidth
+ notice('Ширина видео '+videoWidth+' px · максимум '+(mode.value==='native'?1280:1400)+' px')
+ mode.blur()
+}
+for(const el of document.querySelectorAll('[data-index]'))el.onclick=()=>{overview.showModal();search.focus()}
+overview.querySelector('.close').onclick=()=>overview.close()
+overview.onclick=e=>{
+ const r=overview.getBoundingClientRect()
+ if(e.target===overview&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))overview.close()
+}
+zoom.onclick=()=>zoom.close()
+search.oninput=()=>{
+ let count=0
+ for(const item of grid.children){
+   item.hidden=!item.textContent.toLowerCase().includes(search.value.trim().toLowerCase())
+   if(!item.hidden)count++
+ }
+ overview.querySelector('p').hidden=!!count
+}
+for(const panel of project.children){
+ if(panel.id==='about'){
+   const item=document.createElement('button')
+   item.textContent='About the project'
+   item.onclick=()=>{overview.close();panel.scrollIntoView()}
+   grid.append(item)
+   continue
+ }
+ const photo=panel.querySelector('img'),clip=panel.querySelector('video')
+ const thumb=document.createElement('img'),item=document.createElement('button')
+ thumb.alt=''
+ thumb.loading='lazy'
+ thumb.src=photo?.src||clip.poster
+ item.append(thumb,panel.id.slice(1)+' · '+(photo?.alt||clip.parentNode.title))
+ item.onclick=()=>{overview.close();panel.scrollIntoView()}
+ grid.append(item)
+ if(photo){
+   photo.loading=panel===project.firstElementChild?'eager':'lazy'
+   photo.tabIndex=0
+   photo.onclick=()=>{zoom.querySelector('img').src=photo.src;zoom.showModal();zoom.scrollTop=0}
+   photo.onkeydown=e=>{if(e.key==='Enter')photo.click()}
+ }
+}
+for(const action of ['follow','like','save','info','share']){
+ const group=document.querySelectorAll('[data-'+action+']')
+ for(const el of group)el.onclick=()=>{
+   if(['like','follow','save'].includes(action)){
+     const on=el.getAttribute('aria-pressed')!=='true'
+     for(const b of group)b.setAttribute('aria-pressed',on)
+     if(action==='follow')document.querySelector('.follow').textContent=on?'Following':'Follow'
+   }
+   notice('Локальное превью · проект не опубликован')
+ }
+}
+<!--playback-->
+</script>
+</body>
+</html>

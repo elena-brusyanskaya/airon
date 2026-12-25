@@ -1,0 +1,1024 @@
+const img01 = `assets/59faba5049961276.png`;
+const imgImage146588 = `assets/4b89ddec8eeff852.png`;
+const imgBgHero = `assets/dbcad0e1c90612af.png`;
+const imgBgHero1 = `assets/9501826415a3f270.png`;
+const imgImage146589 = `assets/b13a8a089bd403ee.png`;
+const img04 = `assets/70cd35b2c2125337.png`;
+const imgAiron12 = `assets/620c50781154623b.png`;
+const imgRectangle2085654601 = `assets/89882864202421a6.png`;
+const imgRectangle2085654602 = `assets/fa0b9195024419ce.png`;
+const imgScreenshot20261224At1843161 = `assets/850131f94c06b408.png`;
+const imgRectangle2085654603 = `assets/f07dc9e429a73ead.png`;
+const imgCabinAisle = `assets/a11bb5b9a7460aad.png`;
+const imgImage146465 = `assets/ee56c708a8c2bbf8.png`;
+const imgCabinSeating = `assets/2f94a788368b34bc.png`;
+const imgCabinSeating1 = `assets/e0931d7a2cd2b717.png`;
+const imgPc24CockpitProfile = `assets/1b96fca41c4d5eac.png`;
+const imgPc24CockpitProfile1 = `assets/e6b95619d521e462.png`;
+const imgPc24CockpitProfile2 = `assets/b052e6f75ffef36e.png`;
+const imgImage146592 = `assets/d727ba28b1032fa6.png`;
+const imgIPhoneCabinDimensions701169M = `assets/52c53f22e0f35e70.png`;
+const imgChiaroscuro = `assets/12967afc6ce111a5.png`;
+const imgRectangle2085654620 = `assets/2f6058608f23b51e.png`;
+const imgRectangle2085654621 = `assets/18c43b99efadba17.png`;
+const imgRectangle2085654622 = `assets/8e834f3e3cd34f3f.png`;
+const imgChiaroscuro1 = `assets/0c280281cd005f63.png`;
+const imgDiningPhotograph = `assets/05574ef62086cce0.png`;
+const imgDiningPhotograph1 = `assets/423c94140f78eca2.png`;
+const imgDiningPhotograph2 = `assets/e722ff730bf1706e.png`;
+const imgImage146559 = `assets/daf48fc746f94a9b.png`;
+const imgImage146560 = `assets/6e5aa0646bd74369.png`;
+const imgComfortAmenitiesPhotograph = `assets/f49e3e1881784808.png`;
+const imgComfortAmenitiesPhotograph1 = `assets/19b5cb42217f0b9f.png`;
+const imgDiningPhotograph3 = `assets/78747ff28a4a09e3.png`;
+const imgDiningPhotograph4 = `assets/ee07c3650478824e.png`;
+const imgDiningPhotograph5 = `assets/f0c147229a712607.png`;
+const imgImage146593 = `assets/0e59870808c0d3b0.png`;
+const imgPc24Boarding = `assets/b3290ff72dd9f429.png`;
+const imgImage146585 = `assets/c0eaa8480c96006a.png`;
+const imgGradientTextContrast = `assets/a8e440d17eba2c6d.png`;
+const imgGradientTextContrast1 = `assets/058c9fe70675eefa.png`;
+const imgGradientTextContrast2 = `assets/93a875ec7fc39a74.png`;
+const imgScreenshot20261223At1343211 = `assets/3ee620a732b7c37d.png`;
+const imgImage146594 = `assets/02a588360d830b41.png`;
+const imgImage146595 = `assets/f0a841f80b3c26b8.png`;
+const imgImage146590 = `assets/9f50c9db3ea4d9a9.png`;
+const img05FlightPoster = `assets/4fc33c2ad6c8c9f1.png`;
+const imgImage146596 = `assets/449ef9a129499a3a.png`;
+const imgButton = `assets/31c1eef12514c933.svg`;
+const imgLogo = `assets/6802014a18647a78.svg`;
+const imgUnion = `assets/50011b62a470066b.svg`;
+const imgLogo1 = `assets/1afd47efddd4f9ce.svg`;
+const imgRectangle2085654595 = `assets/b1f468f8bf3432a5.svg`;
+const imgRectangle2085654596 = `assets/ddcdc50f972321a6.svg`;
+const imgVector13 = `assets/c05d714f7e822d80.svg`;
+const imgRectangle2085654594 = `assets/603f9b5b8b8432b8.svg`;
+const imgUnion1 = `assets/084c046a738b476b.svg`;
+const imgRectangle2085654597 = `assets/2aa33ed8e1594806.svg`;
+const imgLogo2 = `assets/806203240a858ead.svg`;
+const imgUnion2 = `assets/11528b1a9f909a4d.svg`;
+const imgLogo3 = `assets/ca0a081fdf7be9f6.svg`;
+const imgLogo4 = `assets/1cbb5a077777afab.svg`;
+const imgLogo5 = `assets/a28b5aa7c9cbc2e6.svg`;
+const imgLogo6 = `assets/595e14ea516d4962.svg`;
+const imgUnion3 = `assets/3dcb58e1bab2d452.svg`;
+const imgLogo7 = `assets/79cab20db7da7691.svg`;
+const imgLogo8 = `assets/0b121aedf420504b.svg`;
+const imgLogo9 = `assets/bf81d094706a87e9.svg`;
+const imgLogo10 = `assets/762da6b2bdb852cf.svg`;
+const imgLogo11 = `assets/9af1bb64da92efb3.svg`;
+const imgUnion4 = `assets/0ce8dba85f85b556.svg`;
+
+export default function V() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="1501:5019" data-name="v4">
+      <div className="h-[1440px] relative shrink-0 w-full" data-node-id="1501:5003" data-name="01">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img01} />
+        <div className="absolute h-[1440px] left-0 top-0 w-[1920px]" data-node-id="1501:5001" data-name="image 146588">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146588} />
+        </div>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] left-[20px] text-[13px] text-white top-[20px] uppercase w-[191px]" data-node-id="1501:5004">
+          OCTOBER-NOVEMBER
+          <br aria-hidden />
+          2026
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] right-[20px] text-[13px] text-right text-white top-[20px] uppercase w-[216px]" data-node-id="1501:5006">
+          UI/UX design
+          <br aria-hidden />
+          FRONT-END development
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] left-[20px] text-[13px] text-white top-[876px] uppercase w-[216px] whitespace-pre-wrap" data-node-id="1501:5008">{`STEP INSIDE  THE PILATUS PC-24 BEFORE TAKEOFF`}</p>
+      </div>
+      <div className="bg-white content-stretch flex flex-col items-start overflow-clip pt-[108px] px-[24px] relative shrink-0 w-[1920px]" data-node-id="1520:352" data-name="02 / About AIRON">
+        <div className="content-stretch flex items-start justify-center overflow-clip pb-[120px] relative shrink-0 w-[1872px]" data-node-id="1520:354" data-name="Project introduction">
+          <div className="[word-break:break-word] font-['Manrope:Medium'] font-medium leading-[0] relative shrink-0 text-[#101318] text-[16px] tracking-[-2%] w-[724px] whitespace-pre-wrap" data-node-id="1520:362">
+            <p className="leading-[19px] mb-0 text-[#94a0b1]">About the Company and Concept:</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="leading-[19px] mb-0 text-[#313944]">AIRON Aviation arranges private flights from Chicago to destinations across North America, Europe and beyond.</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="leading-[19px] mb-0 text-[#313944]">When we started working on the website, we imagined showing a passenger around the Pilatus PC‑24 for the first time. What would they want to see up close? How much room would they have to stretch out, and could they bring a mountain bike along?</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="leading-[19px] mb-0 text-[#313944]">With these questions in mind, we designed the page as a guided tour. As visitors scroll, the aircraft turns in 3D and the view moves closer. We paired the cabin dimensions with photographs of the interior and used animation to show just how much fits into the 2.5 m³ baggage compartment.</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="leading-[19px] mb-0">​</p>
+            <p className="mb-0">
+              <span className="leading-[19px] text-[#94a0b1]">
+                Client: AIRON AVIATION
+                <br aria-hidden />
+                {`Website: `}
+              </span>
+              <span className="leading-[19px] text-[#006bff]">aironjets.com</span>
+            </p>
+            <p className="leading-[19px]">​</p>
+          </div>
+        </div>
+      </div>
+      <div className="h-[1080px] relative shrink-0 w-[1920px]" data-node-id="1501:5032" style={{ backgroundImage: "linear-gradient(90deg, rgb(237, 240, 243) 0%, rgb(237, 240, 243) 100%), linear-gradient(90deg, rgb(222, 222, 224) 0%, rgb(222, 222, 224) 100%)" }}>
+        <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-gradient-to-b from-[#03f] from-[61.991%] h-[810px] left-1/2 overflow-clip to-[#006aff] top-1/2 w-[1440px]" data-node-id="1501:5034" data-name="695289">
+          <div className="-translate-x-1/2 absolute h-[810.638px] left-[calc(50%+0.47px)] top-0 w-[1443.949px]" data-node-id="1501:5035" data-name="BG_Hero">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBgHero} />
+          </div>
+          <div className="absolute content-stretch flex flex-col gap-[15px] items-end left-0 px-[15px] top-[543px] w-[1440px]" data-node-id="1501:5036">
+            <div className="border-[#ffffff4d] border-b-[0.75px] border-solid h-[37.5px] relative shrink-0 w-full" data-node-id="1501:5037">
+              <div className="absolute content-stretch flex items-center justify-center left-0 pb-[12px] top-0" data-node-id="1501:5038">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[25.5px] text-white tracking-[5%] uppercase whitespace-nowrap" data-node-id="1501:5039">
+                  airon
+                </p>
+              </div>
+              <div className="absolute bottom-[-0.75px] content-stretch flex flex-col items-start justify-between left-[1299.01px] top-0 w-[111px]" data-node-id="1501:5040">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[13.5px] text-white tracking-[-1%] uppercase whitespace-nowrap" data-node-id="1501:5041">
+                  Book the Flihgt
+                </p>
+                <div className="h-[2.25px] relative shrink-0 w-full" data-node-id="1501:5042" data-name="Button">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgButton} />
+                </div>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Manrope:Medium'] font-medium items-center justify-between leading-[0.9] relative shrink-0 text-[72px] text-white uppercase w-[938.25px] whitespace-nowrap" data-node-id="1501:5043">
+              <p className="relative shrink-0" data-node-id="1501:5044">
+                Your jet
+              </p>
+              <p className="relative shrink-0" data-node-id="1501:5045">
+                awaits
+              </p>
+            </div>
+          </div>
+          <div className="absolute content-stretch flex items-center justify-between left-0 p-[15px] top-0 w-[1440.001px]" data-node-id="1501:5046" data-name="Header">
+            <div className="h-[35.188px] relative shrink-0 w-[104.336px]" data-node-id="I1501:5046;1027:4809" data-name="Logo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo} />
+            </div>
+            <div className="backdrop-blur-[37.5px] bg-white content-stretch flex gap-[37.5px] h-[33px] items-center px-[12px] py-[6px] relative rounded-[3px] shrink-0" data-node-id="I1501:5046;1027:4815" data-name="Menu">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[#313944] text-[12px] tracking-[-1%] uppercase whitespace-nowrap" data-node-id="I1501:5046;1027:4816">
+                Menu
+              </p>
+              <div className="relative shrink-0 size-[9px]" data-node-id="I1501:5046;1027:4817" data-name="Union">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="h-[1080px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1501:5062" style={{ backgroundImage: "linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%), linear-gradient(90deg, rgb(222, 222, 224) 0%, rgb(222, 222, 224) 100%)" }}>
+        <div className="absolute bg-white h-[1080px] overflow-clip right-0 top-0 w-[960px]" data-node-id="1501:5086" data-name="Menu">
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-[#101318] h-[840px] left-1/2 overflow-clip top-[calc(50%-2px)] w-[388px]" data-node-id="1501:5087" data-name="AIRON / Menu · 390/Default">
+            <div className="[word-break:break-word] absolute content-stretch flex flex-col font-['Manrope:Regular'] font-normal gap-[22px] items-start left-0 pl-[14px] text-[31.935px] text-white top-[85px] tracking-[-4%] uppercase w-[283.425px]" data-node-id="1501:5088" data-name="Navigation">
+              <p className="leading-[1.05] relative shrink-0 w-[243.506px]" data-node-id="1501:5089">
+                Home
+              </p>
+              <p className="leading-[1.05] relative shrink-0 w-[243.506px]" data-node-id="1501:5090">
+                Jets
+              </p>
+              <div className="leading-[0] relative shrink-0 w-[243.506px]" data-node-id="1501:5091">
+                <p className="leading-[1.05] mb-0">{`Comfort &`}</p>
+                <p className="leading-[1.05]">Amenities</p>
+              </div>
+              <p className="leading-[1.05] relative shrink-0 w-[243.506px]" data-node-id="1501:5092">
+                Geography
+              </p>
+            </div>
+            <div className="-translate-x-1/2 absolute h-[35.927px] left-[calc(50%-120.62px)] top-[442px] w-[118.759px]" data-node-id="1501:5093" data-name="Book the flight">
+              <p className="-translate-x-full [word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.18] left-[119px] text-[13.972px] text-right text-white top-0 uppercase whitespace-nowrap" data-node-id="1501:5094">
+                Book the flight
+              </p>
+              <div className="absolute bg-white h-[2.994px] left-0 top-[32.93px] w-[118.759px]" data-node-id="1501:5095" data-name="Underline" />
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.35] left-[14px] text-[12.974px] text-white top-[361px] uppercase w-[224.545px]" data-node-id="1501:5096">
+              Hello@AironJets.com
+            </p>
+            <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.35] left-[14px] text-[12.974px] text-white top-[384px] w-[209.575px]" data-node-id="1501:5097">
+              +971 78 788 0909
+            </p>
+            <div className="-translate-x-1/2 absolute bottom-[14px] h-[308px] left-[calc(50%-0.5px)] overflow-clip w-[359px]" data-node-id="1501:5098" data-name="Page preview">
+              <div className="absolute aspect-[2736/1536] bottom-[-68px] left-[-135.65%] right-0 rounded-[4px]" data-node-id="1501:5100" data-name="BG_Hero">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[4px] size-full" src={imgBgHero1} />
+              </div>
+            </div>
+            <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip pl-[14px] pr-[15.968px] py-[15.968px] top-0 w-[388px]" data-node-id="1501:5114" data-name="Header390">
+              <div className="h-[18.516px] relative shrink-0 w-[54.891px]" data-node-id="1501:5115" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo1} />
+              </div>
+              <div className="content-stretch flex gap-[3.992px] h-[31.935px] items-center overflow-clip px-[11.976px] py-[7.984px] relative rounded-[4.99px] shrink-0" data-node-id="1501:5121" style={{ backgroundImage: "linear-gradient(90deg, rgb(35, 39, 47) 0%, rgb(35, 39, 47) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[11.976px] text-white tracking-[-0.3%] uppercase w-[49.899px]" data-node-id="1501:5122">
+                  Close
+                </p>
+                <div className="relative shrink-0 size-[11.976px]" data-node-id="1501:5123">
+                  <div className="absolute flex items-center justify-center left-[1.75px] size-[8.468px] top-[1.75px]" data-node-id="1501:5124">
+                    <div className="flex-none rotate-45">
+                      <div className="bg-white h-[1.996px] relative w-[9.98px]" data-name="Plus" />
+                    </div>
+                  </div>
+                  <div className="absolute flex items-center justify-center left-[1.75px] size-[8.468px] top-[1.75px]" data-node-id="1501:5125">
+                    <div className="flex-none rotate-45">
+                      <div className="bg-white h-[9.98px] relative w-[1.996px]" data-name="Plus" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[1080px] left-0 top-0 w-[960px]" data-node-id="1507:5129" data-name="image 146589">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146589} />
+        </div>
+      </div>
+      <div className="h-[1080px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1541:7001">
+        <div className="-translate-x-1/2 absolute h-[1406px] left-1/2 top-[-76px] w-[1920px]" data-node-id="1541:6997" data-name="04 / Интерактивная экспозиция · видео">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img04} />
+        </div>
+        <div className="-translate-x-1/2 absolute h-[700px] left-[calc(50%-130px)] top-[164px] w-[900px]" data-node-id="1548:342" data-name="AIRON / Экран ноутбука · 12+">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgAiron12} />
+        </div>
+      </div>
+      <div className="bg-[#e8edf3] h-[1131px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1507:5183">
+        <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[1536.814px] items-center justify-center left-[calc(50%+496.4px)] top-[calc(50%+1475.73px)] w-[0.822px]" data-node-id="1507:5515">
+          <div className="-rotate-90 flex-none">
+            <div className="h-[0.822px] relative w-[1536.814px]">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654595} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-white h-[449px] left-[952.28px] overflow-clip top-[6653px] w-[390px]" data-node-id="1507:5576" data-name="05 / Cabin length">
+          <div className="-translate-x-1/2 absolute h-[244px] left-[calc(50%-0.5px)] top-0 w-[391px]" data-node-id="1507:5577">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654601} />
+              <img alt="" className="absolute max-w-none object-bottom size-full" src={imgRectangle2085654602} />
+            </div>
+          </div>
+          <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[calc(50%+114.5px)] uppercase w-[390px]" data-node-id="1507:5578">
+            <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1507:5579">
+              Baggage compartment
+            </p>
+            <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1507:5580">
+              2.50 m³
+            </p>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[1536.814px] items-center justify-center left-[calc(50%-795.59px)] top-[calc(50%+1475.73px)] w-[0.822px]" data-node-id="1508:5710">
+          <div className="-rotate-90 flex-none">
+            <div className="h-[0.822px] relative w-[1536.814px]">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654596} />
+            </div>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 absolute h-[998px] left-1/2 overflow-clip top-[61px] w-[1774px]" data-node-id="1624:2245">
+          <div className="absolute h-[1131px] left-[-74px] top-[-61px] w-[1920px]" data-node-id="1624:2079" data-name="Screenshot 2026-12-24 at 18.43.16 1">
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+              <img alt="" className="absolute h-[157.1%] left-[-43.16%] max-w-none top-[-33.19%] w-[143.16%]" src={imgScreenshot20261224At1843161} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[var(--menubg,#e8edf3)] h-[3163px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1624:2094">
+        <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[1536.814px] items-center justify-center left-[calc(50%+496.4px)] top-[calc(50%-1373.27px)] w-[0.822px]" data-node-id="1624:2096">
+          <div className="-rotate-90 flex-none">
+            <div className="h-[0.822px] relative w-[1536.814px]">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654595} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-white h-[449px] left-[952.28px] overflow-clip top-[5600px] w-[390px]" data-node-id="1624:2097" data-name="05 / Cabin length">
+          <div className="-translate-x-1/2 absolute h-[244px] left-[calc(50%-0.5px)] top-0 w-[391px]" data-node-id="1624:2098">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654601} />
+              <img alt="" className="absolute max-w-none object-bottom size-full" src={imgRectangle2085654602} />
+            </div>
+          </div>
+          <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[calc(50%+114.5px)] uppercase w-[390px]" data-node-id="1624:2099">
+            <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2100">
+              Baggage compartment
+            </p>
+            <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2101">
+              2.50 m³
+            </p>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[1536.814px] items-center justify-center left-[calc(50%-795.59px)] top-[calc(50%-1373.27px)] w-[0.822px]" data-node-id="1624:2102">
+          <div className="-rotate-90 flex-none">
+            <div className="h-[0.822px] relative w-[1536.814px]">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654596} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-[#f3f9ff] h-[720px] left-0 overflow-clip top-[328px] w-[1280px]" data-node-id="1624:2103" data-name="4 block">
+          <div className="-translate-x-1/2 absolute bg-white h-[514.027px] left-[calc(54.17%-37.37px)] top-[79.34px] w-[1185.27px]" data-node-id="1624:2104" data-name="image 1" />
+          <div className="absolute h-[82.667px] left-[calc(75%+3.33px)] overflow-clip top-[442.67px] w-[301.333px]" data-node-id="1624:2105">
+            <p className="-translate-x-full [word-break:break-word] absolute font-['Montserrat:Regular'] font-normal leading-none left-[302px] text-[160px] text-right text-white top-0 uppercase whitespace-nowrap" data-node-id="1624:2106">
+              80+
+            </p>
+          </div>
+          <p className="[word-break:break-word] absolute font-['Montserrat:SemiBold'] font-semibold leading-[1.5] left-[34.66px] text-[10.667px] text-white top-[399.33px] uppercase whitespace-nowrap" data-node-id="1624:2107">
+            Countries Served
+          </p>
+          <div className="absolute h-0 left-[34.66px] top-[429.33px] w-[390px]" data-node-id="1624:2108">
+            <div className="absolute inset-[-1px_0]">
+              <img alt="" className="block max-w-none size-full" src={imgVector13} />
+            </div>
+          </div>
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[720px] left-[calc(50%+0.34px)] top-1/2 w-[1282px]" data-node-id="1624:2109">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654594} />
+          </div>
+          <div className="absolute backdrop-blur-[33.333px] bg-white content-stretch flex h-[29.333px] items-center justify-between left-[calc(91.67%-0.67px)] px-[10.667px] py-[5.333px] rounded-[4px] top-[16px] w-[92px]" data-node-id="1624:2110" data-name="Open">
+            <div className="[word-break:break-word] flex flex-col font-['Montserrat:Bold'] font-bold justify-center leading-[0] relative shrink-0 text-[#313944] text-[10.667px] tracking-[-0.3333px] uppercase whitespace-nowrap" data-node-id="1624:2111">
+              <p className="leading-none">Menu</p>
+            </div>
+            <div className="relative shrink-0 size-[8px]" data-node-id="1624:2112" data-name="Union">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion1} />
+            </div>
+          </div>
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[1246px] items-center justify-center left-[calc(33.33%+9px)] top-[calc(50%-197px)] w-[0.667px]" data-node-id="1624:2113">
+            <div className="-rotate-90 flex-none">
+              <div className="h-[0.667px] relative w-[1246px]">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085654597} />
+              </div>
+            </div>
+          </div>
+          <div className="-translate-y-1/2 [word-break:break-word] absolute contents left-[calc(8.33%+5.33px)] top-[calc(50%+18.84px)] uppercase" data-node-id="1624:2114">
+            <p className="absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] left-[calc(8.33%+12.67px)] text-[#94a0b1] text-[12px] top-[calc(50%-35.33px)] w-[196px]" data-node-id="1624:2115">
+              Passenger capacity
+            </p>
+            <p className="absolute font-['Manrope:Medium'] font-medium leading-[0.9] left-[calc(8.33%+5.33px)] text-[#313944] text-[96.667px] top-[calc(50%-14px)] whitespace-nowrap" data-node-id="1624:2116">
+              Up to 8
+            </p>
+          </div>
+          <div className="absolute h-[720px] right-0 top-[0.38px] w-[639px]" data-node-id="1624:2117">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle2085654603} />
+          </div>
+          <div className="[word-break:break-word] absolute content-stretch flex font-['Manrope:Medium'] font-medium gap-[8px] items-center leading-none left-[92.66px] text-[16px] top-[20.66px] uppercase whitespace-nowrap" data-node-id="1624:2118">
+            <p className="relative shrink-0 text-[#313944]" data-node-id="1624:2119">
+              PC — 24
+            </p>
+            <p className="relative shrink-0 text-[#94a0b1]" data-node-id="1624:2120">
+              Specifications
+            </p>
+          </div>
+          <div className="absolute content-stretch flex items-center justify-between left-0 p-[13.333px] top-0 w-[1282.667px]" data-node-id="1624:2121" data-name="Header">
+            <div className="h-[20px] relative shrink-0 w-[59.305px]" data-node-id="I1624:2121;1027:4829" data-name="Logo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo2} />
+            </div>
+            <div className="backdrop-blur-[33.333px] bg-[var(--menubg,#e8edf3)] content-stretch flex gap-[33.333px] h-[29.333px] items-center px-[10.667px] py-[5.333px] relative rounded-[2.667px] shrink-0" data-node-id="I1624:2121;1027:4835" data-name="Menu">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[#313944] text-[10.667px] tracking-[-1%] uppercase whitespace-nowrap" data-node-id="I1624:2121;1027:4836">
+                Menu
+              </p>
+              <div className="relative shrink-0 size-[8px]" data-node-id="I1624:2121;1027:4837" data-name="Union">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion2} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] left-[calc(50%-320px)] text-[#313944] text-[13px] top-[83px] uppercase w-[307px]" data-node-id="1624:2143">{`AIRON is a new-generation meal delivery service designed for busy people who want to eat well without spending time on cooking or planning. `}</p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.5] left-[calc(50%-320px)] text-[#313944] text-[13px] top-[1114px] uppercase w-[313px]" data-node-id="1624:2334">{`AIRON is a new-generation meal delivery service designed for busy people who want to eat well without spending time on cooking or planning. `}</p>
+        <div className="absolute bg-white h-[900px] left-[1388px] overflow-clip top-[328px] w-[390px]" data-node-id="1624:2164" data-name="05 / Cabin length">
+          <div className="-translate-x-1/2 absolute h-[470px] left-[calc(50%-0.5px)] top-0 w-[391px]" data-node-id="1624:2165">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654601} />
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654603} />
+            </div>
+          </div>
+          <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[calc(50%+230px)] uppercase w-[390px]" data-node-id="1624:2166">
+            <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2167">
+              Passenger capacity
+            </p>
+            <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2168">
+              Up to 8
+            </p>
+          </div>
+          <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[16px] top-0 w-[390px]" data-node-id="1624:2169" data-name="Header390">
+            <div className="h-[18.547px] relative shrink-0 w-[55px]" data-node-id="I1624:2169;1155:10659" data-name="Logo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo3} />
+            </div>
+            <div className="bg-white content-stretch flex gap-[4px] h-[32px] items-center overflow-clip px-[12px] py-[8px] relative rounded-[5px] shrink-0" data-node-id="I1624:2169;1155:10665" data-name="Menu">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[12px] tracking-[-0.3%] uppercase w-[50px]" data-node-id="I1624:2169;1155:10666">
+                Menu
+              </p>
+              <div className="relative shrink-0 size-[12px]" data-node-id="I1624:2169;1155:10667">
+                <div className="absolute bg-[#313944] h-[2px] left-px top-[5px] w-[10px]" data-node-id="I1624:2169;1155:10668" data-name="Plus" />
+                <div className="absolute bg-[#313944] h-[10px] left-[5px] top-px w-[2px]" data-node-id="I1624:2169;1155:10669" data-name="Plus" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[130px] top-[1479px]" data-node-id="1624:2349">
+          <div className="absolute bg-[var(--lightbg,#f4f7fa)] h-[660.706px] left-[130px] overflow-clip top-[2258.29px] w-[390px]" data-node-id="1624:2307" data-name="05 / Cabin length">
+            <div className="absolute h-[252px] left-0 top-[-607px] w-[190px]" data-node-id="1624:2308" data-name="Cabin / aisle">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCabinAisle} />
+            </div>
+            <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[calc(50%-597.35px)] uppercase w-[390px]" data-node-id="1624:2310">
+              <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2311">
+                Cabin length
+              </p>
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2312">
+                7.01 m
+              </p>
+            </div>
+            <div className="[word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[193px] uppercase w-[390px]" data-node-id="1624:2313">
+              <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2314">
+                Cabin Width
+              </p>
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2315">
+                1.69 m
+              </p>
+            </div>
+            <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[16px] top-[-607px] w-[390px]" data-node-id="1624:2316" data-name="Header390">
+              <div className="h-[18.547px] relative shrink-0 w-[55px]" data-node-id="I1624:2316;1155:10659" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo3} />
+              </div>
+              <div className="bg-white content-stretch flex gap-[4px] h-[32px] items-center overflow-clip px-[12px] py-[8px] relative rounded-[5px] shrink-0" data-node-id="I1624:2316;1155:10665" data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[12px] tracking-[-0.3%] uppercase w-[50px]" data-node-id="I1624:2316;1155:10666">
+                  Menu
+                </p>
+                <div className="relative shrink-0 size-[12px]" data-node-id="I1624:2316;1155:10667">
+                  <div className="absolute bg-[#313944] h-[2px] left-px top-[5px] w-[10px]" data-node-id="I1624:2316;1155:10668" data-name="Plus" />
+                  <div className="absolute bg-[#313944] h-[10px] left-[5px] top-px w-[2px]" data-node-id="I1624:2316;1155:10669" data-name="Plus" />
+                </div>
+              </div>
+            </div>
+            <div className="absolute bottom-[-0.29px] h-[253px] right-[200px] w-[190px]" data-node-id="1624:2317" data-name="image 146465">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146465} />
+            </div>
+          </div>
+          <div className="absolute content-stretch flex flex-col h-[837.093px] items-start left-[130px] top-[1479px] w-[390px]" data-node-id="1624:2291">
+            <div className="content-stretch flex flex-col h-[840px] items-start relative shrink-0 w-full" data-node-id="1624:2246">
+              <div className="bg-[var(--lightbg,#f4f7fa)] border-6 border-black border-solid h-[840px] overflow-clip relative rounded-[8px] shrink-0 w-full" data-node-id="1624:2199" data-name="05 / Cabin length">
+                <div className="absolute h-[252px] left-0 top-[-430px] w-[190px]" data-node-id="1624:2200" data-name="Cabin / aisle">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCabinAisle} />
+                </div>
+                <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-[calc(50%-508px)] uppercase w-[390px]" data-node-id="1624:2201">
+                  <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2202">
+                    Cabin length
+                  </p>
+                  <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2203">
+                    7.01 m
+                  </p>
+                </div>
+                <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[16px] top-[-430px] w-[390px]" data-node-id="1624:2204" data-name="Header390">
+                  <div className="h-[18.547px] relative shrink-0 w-[55px]" data-node-id="I1624:2204;1155:10659" data-name="Logo">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo4} />
+                  </div>
+                  <div className="bg-[var(--lightbg,#f4f7fa)] content-stretch flex gap-[4px] h-[32px] items-center overflow-clip px-[12px] py-[8px] relative rounded-[5px] shrink-0" data-node-id="I1624:2204;1155:10665" data-name="Menu">
+                    <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[12px] tracking-[-0.3%] uppercase w-[50px]" data-node-id="I1624:2204;1155:10666">
+                      Menu
+                    </p>
+                    <div className="relative shrink-0 size-[12px]" data-node-id="I1624:2204;1155:10667">
+                      <div className="absolute bg-[#313944] h-[2px] left-px top-[5px] w-[10px]" data-node-id="I1624:2204;1155:10668" data-name="Plus" />
+                      <div className="absolute bg-[#313944] h-[10px] left-[5px] top-px w-[2px]" data-node-id="I1624:2204;1155:10669" data-name="Plus" />
+                    </div>
+                  </div>
+                </div>
+                <div className="-translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[4px] items-start left-0 text-center top-1/2 uppercase w-[390px]" data-node-id="1624:2205">
+                  <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[#94a0b1] text-[14px] tracking-[-0.3%] w-full" data-node-id="1624:2206">
+                    Cabin length
+                  </p>
+                  <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[#313944] text-[76px] tracking-[-4%] w-full" data-node-id="1624:2207">
+                    7.01 m
+                  </p>
+                </div>
+                <div className="absolute h-[253px] left-0 top-0 w-[190px]" data-node-id="1624:2208" data-name="Cabin / aisle">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCabinAisle} />
+                </div>
+                <div className="absolute bottom-0 h-[253px] right-0 w-[189px]" data-node-id="1624:2209" data-name="Cabin / seating">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgCabinSeating} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 absolute bg-[var(--lightbg,#f4f7fa)] border-6 border-black border-solid h-[840px] left-[calc(50%+331px)] overflow-clip rounded-[14.067px] top-[1479px] w-[1326px]" data-node-id="1624:2272" data-name="05 / Cabin length">
+          <div className="absolute h-[470px] left-0 top-0 w-[360px]" data-node-id="1624:2273" data-name="Cabin / aisle">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgCabinAisle} />
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgImage146465} />
+            </div>
+          </div>
+          <div className="absolute bottom-0 h-[470px] right-0 w-[360px]" data-node-id="1624:2274" data-name="Cabin / seating">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgCabinSeating} />
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgCabinSeating1} />
+            </div>
+          </div>
+          <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[5.861px] items-start left-[calc(50%-8.69px)] text-center top-[calc(50%+0.43px)] uppercase w-[412.622px]" data-node-id="1624:2275">
+            <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#94a0b1] text-[12px] w-full" data-node-id="1624:2276">
+              Cabin length
+            </p>
+            <p className="font-['Manrope:Medium'] font-medium leading-[0.9] relative shrink-0 text-[#313944] text-[96.667px] w-full" data-node-id="1624:2277">
+              7.01 m
+            </p>
+          </div>
+        </div>
+        <div className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[0] left-[calc(50%-332px)] text-[#313944] text-[13px] top-[2406px] uppercase w-[313px] whitespace-pre-wrap" data-node-id="1624:2346">
+          <p className="leading-[1.5] mb-0">{`AIRON is a new-generation meal delivery service designed for busy people who want to eat well without spending time on cooking or planning. `}</p>
+          <p className="leading-[1.5] mb-0">​</p>
+          <p className="leading-[1.5]">{`AIRON is a new-generation meal delivery service designed for busy people who want to eat well without spending time on cooking or planning. `}</p>
+        </div>
+      </div>
+      <div className="h-[1080px] relative shrink-0 w-full" data-node-id="1514:6817">
+        <div className="absolute h-[1080px] left-0 top-0 w-[960px]" data-node-id="1620:7138">
+          <div className="absolute bg-[#cfd7e0] h-[1080px] left-0 top-0 w-[960px]" data-node-id="1514:6825" />
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-[#81858a] h-[849px] left-1/2 overflow-clip top-[calc(50%+4.5px)] w-[390px]" data-node-id="1514:6827" data-name="04 / PC-24 · The super versatile jet">
+            <div className="absolute h-[876.281px] left-0 top-0 w-[390px]" data-node-id="1514:6828">
+              <div className="absolute h-[1031.063px] left-[-23.16px] top-[-78px] w-[609.375px]" data-node-id="1514:6829" data-name="PC-24 / cockpit profile">
+                <div aria-hidden className="absolute inset-0 pointer-events-none">
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile} />
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile1} />
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile2} />
+                </div>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute content-stretch flex gap-[18px] items-center left-[15.84px] text-white top-[759.31px] uppercase" data-node-id="1514:6830">
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[76px] tracking-[-4%] whitespace-nowrap" data-node-id="1514:6831">
+                PC
+              </p>
+              <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[13px] w-[98px]" data-node-id="1514:6832">
+                <p className="leading-[1.2] mb-0">The super</p>
+                <p className="leading-[1.2] mb-0">versatile</p>
+                <p className="leading-[1.2]">jet</p>
+              </div>
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[76px] text-right tracking-[-4%] w-[126px]" data-node-id="1514:6833">
+                24
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-white h-[1080px] left-[960px] overflow-clip top-0 w-[960px]" data-node-id="1514:6851">
+          <div className="absolute bottom-0 h-[1080px] left-0 w-[960px]" data-node-id="1515:6858" data-name="image 146592">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146592} />
+          </div>
+          <div className="absolute inset-[24.44%_22.5%_5.93%_27.5%]" data-node-id="1619:2" data-name="iPhone · Cabin dimensions · 7.01 × 1.69 m">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgIPhoneCabinDimensions701169M} />
+          </div>
+        </div>
+      </div>
+      <div className="h-[1080px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1513:6770" data-name="21  /  Chiaroscuro">
+        <div className="absolute h-[1080px] left-0 top-0 w-[1920px]" data-node-id="1513:6771" data-name="chiaroscuro">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgChiaroscuro} />
+        </div>
+        <div className="absolute h-[1080px] right-0 top-0 w-[1920px]" data-node-id="1513:6772">
+          <div aria-hidden className="absolute inset-0 pointer-events-none">
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654620} />
+            <img alt="" className="absolute max-w-none object-bottom size-full" src={imgRectangle2085654621} />
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgRectangle2085654622} />
+          </div>
+        </div>
+        <div className="absolute h-[1080px] left-0 top-0 w-[1920px]" data-node-id="1513:6773" data-name="chiaroscuro">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgChiaroscuro1} />
+        </div>
+      </div>
+      <div className="bg-gradient-to-b from-[#e8edf3] from-[9.12%] h-[3898px] relative shrink-0 to-[15.264%] to-white w-[1920px]" data-node-id="1510:6350">
+        <div className="absolute h-[349px] left-[962px] top-[2575px] w-[478px]" data-node-id="1513:6749" data-name="Dining / photograph">
+          <div aria-hidden className="absolute inset-0 pointer-events-none">
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph} />
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph1} />
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph2} />
+          </div>
+        </div>
+        <div className="absolute bg-white h-[378px] left-0 overflow-clip top-[155px] w-[1602px]" data-node-id="1510:6551">
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-white h-[330px] left-[calc(50%-203.5px)] overflow-clip top-1/2 w-[725px]" data-node-id="1510:6552" data-name="4 block">
+            <div className="absolute h-[418px] left-[-24px] top-[-22px] w-[773px]" data-node-id="1510:6553" data-name="image 146559">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146559} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] absolute bottom-[104px] font-['Manrope:SemiBold'] font-semibold indent-[125px] leading-[1.4] left-[calc(50%+484px)] text-[#313944] text-[14px] translate-y-full uppercase w-[297px]" data-node-id="1510:6579">
+            Plush leather seating, high-speed Wi-Fi, gourmet dining and attentive cabin service. Every detail is arranged so you arrive refreshed.
+          </p>
+          <div className="absolute h-[40.324px] left-[31px] top-[24.64px] w-[119.555px]" data-node-id="1510:6569" data-name="Logo">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo5} />
+          </div>
+          <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[0.9] left-[984px] text-[#313944] text-[47.825px] top-[24px] uppercase whitespace-pre" data-node-id="1510:6580">
+            {`Comfort `}
+            <br aria-hidden />
+            {`& Amenities`}
+          </p>
+        </div>
+        <div className="absolute bg-white h-[720px] overflow-clip right-0 top-[678px] w-[1281px]" data-node-id="1510:6582" data-name="4 block">
+          <div className="absolute h-[720.716px] left-[-26.69px] top-0 w-[1334.091px]" data-node-id="1510:6583" data-name="image 146559">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={imgImage146560} />
+              <div className="absolute bg-gradient-to-b from-[#1f212600] from-[61.019%] inset-0 to-[#1f2126b3]" />
+            </div>
+          </div>
+          <div className="absolute h-[241.522px] left-0 top-[479.04px] w-[1283.669px]" data-node-id="1510:6584" />
+          <div className="-translate-x-1/2 absolute border-[#ffffff4d] border-b-[0.667px] border-solid content-stretch flex items-end justify-between left-1/2 pb-[13.344px] top-[551.1px] w-[1256.981px]" data-node-id="1510:6585">
+            <p className="[word-break:break-word] font-['Manrope:Regular'] font-normal leading-[0.9] relative shrink-0 text-[53.375px] text-white uppercase whitespace-nowrap" data-node-id="1510:6586">
+              Transfer
+            </p>
+          </div>
+          <p className="[word-break:break-word] absolute bottom-[94.51px] font-['Manrope:SemiBold'] font-semibold indent-[91.4046859741211px] leading-[1.5] left-[calc(50%-204.83px)] text-[12.009px] text-white translate-y-full uppercase w-[409.653px]" data-node-id="1510:6587">
+            Door-to-door service with a private car waiting on the tarmac. Step off your jet and straight into your ride, with no terminals and no waiting.
+          </p>
+          <div className="absolute content-stretch flex items-center justify-between left-0 p-[13.344px] top-0 w-[1283.669px]" data-node-id="1510:6588" data-name="Header">
+            <div className="h-[20.016px] relative shrink-0 w-[59.352px]" data-node-id="I1510:6588;1027:4819" data-name="Logo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo6} />
+            </div>
+            <div className="backdrop-blur-[33.359px] bg-white content-stretch flex gap-[33.359px] h-[29.356px] items-center px-[10.675px] py-[5.338px] relative rounded-[2.669px] shrink-0" data-node-id="I1510:6588;1027:4825" data-name="Menu">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[#313944] text-[10.675px] tracking-[-1%] uppercase whitespace-nowrap" data-node-id="I1510:6588;1027:4826">
+                Menu
+              </p>
+              <div className="relative shrink-0 size-[8.006px]" data-node-id="I1510:6588;1027:4827" data-name="Union">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion3} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-black h-[1031.692px] left-[483px] overflow-clip top-[1543px] w-[479px]" data-node-id="1510:6599" data-name="06 / Comfort & Amenities">
+          <div
+            className="absolute h-[879.395px] left-0 top-0 w-[479px]"
+            data-node-id="1510:6600"
+            data-name="Comfort
+& Amenities / photograph"
+          >
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-bottom size-full" src={imgComfortAmenitiesPhotograph} />
+              <img alt="" className="absolute max-w-none object-bottom size-full" src={imgComfortAmenitiesPhotograph1} />
+            </div>
+          </div>
+          <div className="absolute bg-gradient-to-b from-[#00000000] h-[615.576px] left-0 to-[#02050aeb] top-[263.82px] w-[479px]" data-node-id="1510:6601" data-name="Gradient / text contrast" />
+          <div className="absolute content-stretch flex flex-col gap-[19.651px] items-start left-[19.65px] top-[745.52px] w-[439.697px]" data-node-id="1510:6602">
+            <div className="[word-break:break-word] font-['Manrope:Medium'] font-medium leading-[0] relative shrink-0 text-[58.954px] text-white tracking-[-4%] uppercase w-full" data-node-id="1510:6603">
+              <p className="leading-none mb-0">Comfort</p>
+              <p className="leading-none">{`& Amenities`}</p>
+            </div>
+            <div className="bg-[#ffffff40] h-[1.228px] relative shrink-0 w-full" data-node-id="1510:6604" data-name="Rule" />
+            <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.4] relative shrink-0 text-[17.195px] text-white uppercase w-full" data-node-id="1510:6605">
+              Plush leather seating, high-speed Wi-Fi, gourmet dining and attentive cabin service. Every detail is arranged so you arrive refreshed.
+            </p>
+          </div>
+          <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[19.651px] top-0 w-[479px]" data-node-id="1510:6606" data-name="Header390">
+            <div className="h-[22.781px] relative shrink-0 w-[67.547px]" data-node-id="I1510:6606;1155:10659" data-name="Logo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo7} />
+            </div>
+            <div className="bg-white content-stretch flex gap-[4.913px] h-[39.303px] items-center overflow-clip px-[14.738px] py-[9.826px] relative rounded-[6.141px] shrink-0" data-node-id="I1510:6606;1155:10665" data-name="Menu">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[14.738px] tracking-[-0.3%] uppercase w-[61.41px]" data-node-id="I1510:6606;1155:10666">
+                Menu
+              </p>
+              <div className="relative shrink-0 size-[14.738px]" data-node-id="I1510:6606;1155:10667">
+                <div className="absolute bg-[#313944] h-[2.456px] left-[1.23px] top-[6.14px] w-[12.282px]" data-node-id="I1510:6606;1155:10668" data-name="Plus" />
+                <div className="absolute bg-[#313944] h-[12.282px] left-[6.14px] top-[1.23px] w-[2.456px]" data-node-id="I1510:6606;1155:10669" data-name="Plus" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <p className="-translate-x-full [word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.4] left-[calc(50%-345px)] text-[#313944] text-[14px] text-right top-[675px] uppercase w-[246px]" data-node-id="1510:6674">
+          The view from the back seat
+          <br aria-hidden />
+          puts you in the car before
+          <br aria-hidden />
+          you’ve even landed.
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.4] left-[calc(50%+26px)] text-[#313944] text-[14px] top-[1543px] uppercase w-[246px]" data-node-id="1510:6676">
+          On mobile, the portrait
+          <br aria-hidden />
+          fades to black so the white
+          <br aria-hidden />
+          text stays easy to read.
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.4] left-[calc(50%+496px)] text-[#313944] text-[14px] top-[2570px] uppercase w-[102px]" data-node-id="1513:6755">
+          Transfer
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.4] left-[calc(50%+417px)] text-[#313944] text-[14px] top-[3261px] uppercase whitespace-nowrap" data-node-id="1513:6756">
+          Dining
+        </p>
+        <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.4] left-[calc(50%-477px)] text-[#313944] text-[14px] top-[3642px] uppercase whitespace-nowrap" data-node-id="1513:6757">
+          Pets
+        </p>
+        <div className="absolute h-[351px] left-[1440px] top-[2924px] w-[480px]" data-node-id="1513:6751" data-name="Dining / photograph">
+          <div aria-hidden className="absolute inset-0 pointer-events-none">
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph} />
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph1} />
+            <img alt="" className="absolute max-w-none object-bottom size-full" src={imgDiningPhotograph3} />
+            <img alt="" className="absolute max-w-none object-cover size-full" src={imgDiningPhotograph4} />
+          </div>
+        </div>
+        <div className="absolute h-[350px] left-[483px] top-[3276px] w-[479px]" data-node-id="1513:6753" data-name="Dining / photograph">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDiningPhotograph5} />
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col h-[1189px] items-start overflow-clip relative shrink-0 w-[1920px]" data-node-id="1510:6294" data-name="Palette">
+        <div className="h-[85px] relative shrink-0 w-full" data-node-id="1510:6315">
+          <div className="absolute bg-[#101318] inset-0" data-node-id="1510:6295" data-name="Colour #101318" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1803px] text-[24px] text-white top-[calc(50%-19.5px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6296">
+            #101318
+          </p>
+        </div>
+        <div className="h-[85px] relative shrink-0 w-full" data-node-id="1510:6314">
+          <div className="absolute bg-[#313944] inset-0" data-node-id="1510:6297" data-name="Colour #313944" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1795px] text-[24px] text-white top-[calc(50%-17.5px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6298">
+            #313944
+          </p>
+        </div>
+        <div className="h-[90px] relative shrink-0 w-full" data-node-id="1510:6313">
+          <div className="absolute bg-[#94a0b1] inset-0" data-node-id="1510:6299" data-name="Colour #9599A1" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1791px] text-[24px] text-white top-[calc(50%-29px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6300">
+            #9599A1
+          </p>
+        </div>
+        <div className="h-[113px] relative shrink-0 w-full" data-node-id="1510:6312">
+          <div className="absolute bg-[var(--menubg,#e8edf3)] inset-0" data-node-id="1510:6301" data-name="Colour #E8EDF3" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1791px] text-[#313944] text-[24px] top-[calc(50%-40.5px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6302">
+            #E8EDF3
+          </p>
+        </div>
+        <div className="h-[174px] relative shrink-0 w-full" data-node-id="1510:6311">
+          <div className="absolute bg-[var(--lightbg,#f4f7fa)] inset-0" data-node-id="1510:6303" data-name="Colour #F5F5F5" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1797px] text-[#313944] text-[24px] top-[calc(50%-71px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6304">
+            #F4F7FA
+          </p>
+        </div>
+        <div className="h-[137px] relative shrink-0 w-full" data-node-id="1510:6310">
+          <div className="absolute bg-white inset-[0_0_-98px_0]" data-node-id="1510:6305" data-name="Colour #FFFFFF" />
+          <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-[34px] left-[1802px] text-[#313944] text-[24px] top-[calc(50%-52.5px)] tracking-[-2%] whitespace-nowrap" data-node-id="1510:6306">
+            #FFFFFF
+          </p>
+        </div>
+        <div className="[word-break:break-word] font-['Manrope:Medium'] font-medium h-[505px] overflow-clip relative shrink-0 text-[#313944] w-full whitespace-nowrap" data-node-id="1510:6327" data-name="Type specimen">
+          <p className="absolute leading-[153.319px] left-[32px] text-[114.989px] top-[286px] tracking-[-4%]" data-node-id="1510:6328">
+            Manrope
+          </p>
+          <p className="absolute leading-[35px] left-[391px] text-[25px] top-[297px] tracking-[-4%]" data-node-id="1510:6329">
+            Medium
+          </p>
+          <p className="-translate-x-1/2 absolute leading-[540px] left-[1675px] text-[438px] text-center top-[-6px] tracking-[-9%]" data-node-id="1510:6330">
+            Aa
+          </p>
+        </div>
+      </div>
+      <div className="h-[1080px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1513:6766" data-name="06  /  The PC-24 in motion">
+        <div className="absolute h-[1082px] left-[-4px] top-0 w-[1924px]" data-node-id="1525:6881" data-name="image 146593">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146593} />
+        </div>
+      </div>
+      <div className="bg-[#dedee0] h-[1080px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1510:6020">
+        <div className="absolute bg-[var(--lightbg,#f4f7fa)] h-[1080px] left-0 overflow-clip top-0 w-[960px]" data-node-id="1510:6021" data-name="Menu">
+          <div className="absolute bg-black h-[844px] left-[285px] overflow-clip top-[118px] w-[390px]" data-node-id="1510:6083" data-name="13 / Choose your jet">
+            <div className="absolute h-[844px] left-0 top-0 w-[390px]" data-node-id="1510:6084" data-name="PC-24 / boarding">
+              <img alt="" className="absolute inset-0 max-w-none object-bottom pointer-events-none size-full" src={imgPc24Boarding} />
+            </div>
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[845px] left-[calc(50%+88.5px)] top-[calc(50%-0.5px)] w-[1501px]" data-node-id="1510:6085" data-name="image 146585">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146585} />
+            </div>
+            <div className="absolute h-[848px] left-0 top-[-3px] w-[391px]" data-node-id="1510:6086" data-name="Gradient / text contrast">
+              <div aria-hidden className="absolute inset-0 pointer-events-none">
+                <div className="absolute inset-0 overflow-hidden">
+                  <img alt="" className="absolute h-full left-[-123.55%] max-w-none top-[-0.05%] w-[384.73%]" src={imgGradientTextContrast} />
+                </div>
+                <img alt="" className="absolute max-w-none object-bottom size-full" src={imgGradientTextContrast1} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-none left-[16px] text-[60px] text-white top-[574px] tracking-[-4%] uppercase w-[350px]" data-node-id="1510:6087">
+              Choose
+            </p>
+            <p className="-translate-x-full [word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-none left-[374px] text-[60px] text-right text-white top-[640px] tracking-[-4%] uppercase w-[350px]" data-node-id="1510:6088">
+              Your jet
+            </p>
+            <div className="absolute border-[#ffffff4d] border-b border-solid content-stretch flex items-start justify-between left-[16px] top-[772px] w-[358px]" data-node-id="1510:6089" data-name="Book">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[14px] text-white tracking-[-1%] uppercase w-[175px]" data-node-id="1510:6090">
+                AIRON
+              </p>
+              <div className="content-stretch flex flex-col gap-[14px] items-end relative shrink-0" data-node-id="1510:6091" data-name="Button">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[14px] text-right text-white tracking-[-1%] uppercase whitespace-nowrap" data-node-id="1510:6092">
+                  Book the flight
+                </p>
+                <div className="bg-white h-[3px] relative shrink-0 w-full" data-node-id="1510:6093" data-name="Rule" />
+              </div>
+            </div>
+            <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[16px] top-0 w-[390px]" data-node-id="1510:6094" data-name="Header390">
+              <div className="h-[18.551px] relative shrink-0 w-[55px]" data-node-id="I1510:6094;1155:10659" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo8} />
+              </div>
+              <div className="bg-white content-stretch flex gap-[4px] h-[32px] items-center overflow-clip px-[12px] py-[8px] relative rounded-[5px] shrink-0" data-node-id="I1510:6094;1155:10665" data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[12px] tracking-[-0.3%] uppercase w-[50px]" data-node-id="I1510:6094;1155:10666">
+                  Menu
+                </p>
+                <div className="relative shrink-0 size-[12px]" data-node-id="I1510:6094;1155:10667">
+                  <div className="absolute bg-[#313944] h-[2px] left-px top-[5px] w-[10px]" data-node-id="I1510:6094;1155:10668" data-name="Plus" />
+                  <div className="absolute bg-[#313944] h-[10px] left-[5px] top-px w-[2px]" data-node-id="I1510:6094;1155:10669" data-name="Plus" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute h-[1080px] left-[960px] top-0 w-[962px]" data-node-id="1510:6139" />
+        </div>
+        <div className="absolute h-[1080px] left-[960px] top-0 w-[962px]" data-node-id="1525:6889" data-name="Gradient / text contrast">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgGradientTextContrast2} />
+        </div>
+        <div className="absolute bg-[#d1d4db] h-[1094px] left-[960px] overflow-clip top-0 w-[962.72px]" data-node-id="1525:6892" data-name="AIRON / MacBook Pro · Pilatus PC-24">
+          <div className="absolute h-[1082px] left-0 top-0 w-[962px]" data-node-id="1525:6896" data-name="Screenshot 2026-12-23 at 13.43.21 1">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261223At1343211} />
+          </div>
+          <div className="absolute h-[1186px] left-0 top-0 w-[1054px]" data-node-id="1525:6918" data-name="image 146594">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146594} />
+          </div>
+        </div>
+      </div>
+      <div className="h-[1080px] relative shrink-0 w-[1920px]" data-node-id="1617:7066">
+        <div className="absolute h-[1080px] left-0 top-0 w-[1920px]" data-node-id="1617:7062" data-name="image 146595">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146595} />
+        </div>
+        <div className="absolute bottom-[351px] h-[457px] left-[455px] w-[1006px]" data-node-id="1617:7067" data-name="image 146590">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146590} />
+        </div>
+      </div>
+      <div className="h-[650px] overflow-clip relative shrink-0 w-[1920px]" data-node-id="1620:7074">
+        <p className="-translate-x-1/2 [word-break:break-word] absolute bottom-[175px] font-['Manrope:ExtraBold'] font-extrabold leading-[0.9] left-1/2 text-[#313944] text-[100px] text-center tracking-[-5%] translate-y-full whitespace-nowrap" data-node-id="1620:7075">
+          Thanks for watching
+        </p>
+        <div className="absolute content-stretch flex gap-[24px] items-start left-[24px] top-[24px]" data-node-id="1621:387">
+          <div className="bg-[#d1d4db] h-[318.182px] overflow-clip relative shrink-0 w-[280px]" data-node-id="1621:429" data-name="AIRON / MacBook Pro · Pilatus PC-24">
+            <div className="absolute h-[314.692px] left-0 top-0 w-[279.791px]" data-node-id="1621:430" data-name="Screenshot 2026-12-23 at 13.43.21 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261223At1343211} />
+            </div>
+            <div className="absolute h-[344.903px] left-[0.23px] top-0 w-[306.58px]" data-node-id="1621:431" data-name="image 146594">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146594} />
+            </div>
+          </div>
+          <div className="bg-[#101318] h-[270px] overflow-clip relative shrink-0 w-[124.763px]" data-node-id="1621:388" data-name="AIRON / Menu · 390/Default">
+            <div className="[word-break:break-word] absolute content-stretch flex flex-col font-['Manrope:Regular'] font-normal gap-[7.073px] items-start left-0 pl-[4.501px] text-[10.267px] text-white top-[27.33px] tracking-[-4%] uppercase w-[91.119px]" data-node-id="1621:389" data-name="Navigation">
+              <p className="leading-[1.05] relative shrink-0 w-[78.285px]" data-node-id="1621:390">
+                Home
+              </p>
+              <p className="leading-[1.05] relative shrink-0 w-[78.285px]" data-node-id="1621:391">
+                Jets
+              </p>
+              <div className="leading-[0] relative shrink-0 w-[78.285px]" data-node-id="1621:392">
+                <p className="leading-[1.05] mb-0">{`Comfort &`}</p>
+                <p className="leading-[1.05]">Amenities</p>
+              </div>
+              <p className="leading-[1.05] relative shrink-0 w-[78.285px]" data-node-id="1621:393">
+                Geography
+              </p>
+            </div>
+            <div className="-translate-x-1/2 absolute h-[11.55px] left-[calc(50%-38.79px)] top-[142.1px] w-[38.18px]" data-node-id="1621:394" data-name="Book the flight">
+              <p className="-translate-x-full [word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.18] left-[38.64px] text-[4.492px] text-right text-white top-0 uppercase whitespace-nowrap" data-node-id="1621:395">
+                Book the flight
+              </p>
+              <div className="absolute bg-white h-[0.963px] left-0 top-[10.59px] w-[38.18px]" data-node-id="1621:396" data-name="Underline" />
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.35] left-[4.5px] text-[4.171px] text-white top-[116.06px] uppercase w-[72.189px]" data-node-id="1621:397">
+              Hello@AironJets.com
+            </p>
+            <p className="[word-break:break-word] absolute font-['Manrope:SemiBold'] font-semibold leading-[1.35] left-[4.5px] text-[4.171px] text-white top-[123.45px] w-[67.377px]" data-node-id="1621:398">
+              +971 78 788 0909
+            </p>
+            <div className="-translate-x-1/2 absolute bottom-[4.45px] h-[99.019px] left-[calc(50%-0.17px)] overflow-clip w-[115.415px]" data-node-id="1621:399" data-name="Page preview">
+              <div className="absolute aspect-[2736/1536] bottom-[-21.86px] left-[-135.66%] right-[-0.01%] rounded-[1.286px]" data-node-id="1621:400" data-name="BG_Hero">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[1.286px] size-full" src={imgBgHero1} />
+              </div>
+            </div>
+            <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip pl-[4.501px] pr-[5.133px] py-[5.133px] top-0 w-[124.739px]" data-node-id="1621:401" data-name="Header390">
+              <div className="h-[5.941px] relative shrink-0 w-[17.688px]" data-node-id="1621:402" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo9} />
+              </div>
+              <div className="content-stretch flex gap-[1.283px] h-[10.267px] items-center overflow-clip px-[3.85px] py-[2.567px] relative rounded-[1.604px] shrink-0" data-node-id="1621:408" style={{ backgroundImage: "linear-gradient(90deg, rgb(35, 39, 47) 0%, rgb(35, 39, 47) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[3.85px] text-white tracking-[-0.3%] uppercase w-[16.042px]" data-node-id="1621:409">
+                  Close
+                </p>
+                <div className="relative shrink-0 size-[3.85px]" data-node-id="1621:410">
+                  <div className="absolute flex items-center justify-center left-[0.57px] size-[2.722px] top-[0.56px]" data-node-id="1621:411">
+                    <div className="flex-none rotate-45">
+                      <div className="bg-white h-[0.642px] relative w-[3.208px]" data-name="Plus" />
+                    </div>
+                  </div>
+                  <div className="absolute flex items-center justify-center left-[0.56px] size-[2.722px] top-[0.56px]" data-node-id="1621:412">
+                    <div className="flex-none rotate-45">
+                      <div className="bg-white h-[3.208px] relative w-[0.642px]" data-name="Plus" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="h-[318px] relative shrink-0 w-[565.333px]" data-node-id="1621:413">
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute bg-gradient-to-b from-[#03f] from-[61.991%] h-[318px] left-1/2 overflow-clip to-[#006aff] top-1/2 w-[565.333px]" data-node-id="1621:414" data-name="695289">
+              <div className="-translate-x-1/2 absolute h-[318.251px] left-[calc(50%+0.17px)] top-0 w-[566.884px]" data-node-id="1621:415" data-name="BG_Hero">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBgHero} />
+              </div>
+            </div>
+          </div>
+          <div className="bg-black h-[270px] overflow-clip relative shrink-0 w-[124.763px]" data-node-id="1621:417" data-name="13 / Choose your jet">
+            <div className="absolute h-[270px] left-0 top-0 w-[124.763px]" data-node-id="1621:418" data-name="PC-24 / boarding">
+              <img alt="" className="absolute inset-0 max-w-none object-bottom pointer-events-none size-full" src={imgPc24Boarding} />
+            </div>
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[270.282px] left-[calc(50%+28.35px)] top-[calc(50%-0.18px)] w-[480.246px]" data-node-id="1621:419" data-name="image 146585">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146585} />
+            </div>
+            <div className="absolute h-[271.28px] left-0 top-[-0.96px] w-[125.083px]" data-node-id="1621:420" data-name="Gradient / text contrast">
+              <div aria-hidden className="absolute inset-0 pointer-events-none">
+                <div className="absolute inset-0 overflow-hidden">
+                  <img alt="" className="absolute h-full left-[-123.55%] max-w-none top-[-0.05%] w-[384.73%]" src={imgGradientTextContrast} />
+                </div>
+                <img alt="" className="absolute max-w-none object-bottom size-full" src={imgGradientTextContrast1} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-none left-[5.12px] text-[19.194px] text-white top-[183.63px] tracking-[-4%] uppercase w-[111.967px]" data-node-id="1621:421">
+              Choose
+            </p>
+            <p className="-translate-x-full [word-break:break-word] absolute font-['Manrope:Medium'] font-medium leading-none left-[119.65px] text-[19.194px] text-right text-white top-[204.74px] tracking-[-4%] uppercase w-[111.967px]" data-node-id="1621:422">
+              Your jet
+            </p>
+            <div className="absolute border-[#ffffff4d] border-b-[0.32px] border-solid content-stretch flex items-start justify-between left-[5.13px] top-[246.96px] w-[114.526px]" data-node-id="1621:423" data-name="Book">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[4.479px] text-white tracking-[-1%] uppercase w-[55.983px]" data-node-id="1621:424">
+                AIRON
+              </p>
+              <div className="content-stretch flex flex-col gap-[4.479px] items-end relative shrink-0" data-node-id="1621:425" data-name="Button">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[4.479px] text-right text-white tracking-[-1%] uppercase whitespace-nowrap" data-node-id="1621:426">
+                  Book the flight
+                </p>
+                <div className="bg-white h-[0.96px] relative shrink-0 w-full" data-node-id="1621:427" data-name="Rule" />
+              </div>
+            </div>
+            <div className="absolute content-stretch flex items-center justify-between left-0 overflow-clip p-[5.118px] top-0 w-[124.763px]" data-node-id="1621:428" data-name="Header390">
+              <div className="h-[5.934px] relative shrink-0 w-[17.602px]" data-node-id="I1621:428;1155:10659" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo10} />
+              </div>
+              <div className="bg-white content-stretch flex gap-[1.28px] h-[10.237px] items-center overflow-clip px-[3.839px] py-[2.559px] relative rounded-[1.6px] shrink-0" data-node-id="I1621:428;1155:10665" data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.38] relative shrink-0 text-[#313944] text-[3.839px] tracking-[-0.3%] uppercase w-[15.995px]" data-node-id="I1621:428;1155:10666">
+                  Menu
+                </p>
+                <div className="relative shrink-0 size-[3.839px]" data-node-id="I1621:428;1155:10667">
+                  <div className="absolute bg-[#313944] h-[0.64px] left-[0.32px] top-[1.6px] w-[3.199px]" data-node-id="I1621:428;1155:10668" data-name="Plus" />
+                  <div className="absolute bg-[#313944] h-[3.199px] left-[1.6px] top-[0.32px] w-[0.64px]" data-node-id="I1621:428;1155:10669" data-name="Plus" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="h-[230px] relative shrink-0 w-[409px]" data-node-id="1621:432" data-name="▶  05-flight  /  poster">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img05FlightPoster} />
+          </div>
+          <div className="bg-[var(--menubg,#e8edf3)] h-[230px] overflow-clip relative shrink-0 w-[204.444px]" data-node-id="1621:488">
+            <div className="absolute bottom-[0.01px] h-[229.993px] left-0 w-[204.444px]" data-node-id="1621:489" data-name="image 146592">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage146596} />
+            </div>
+            <div className="absolute inset-[24.44%_22.5%_5.93%_27.5%]" data-node-id="1621:491" data-name="iPhone · Cabin dimensions · 7.01 × 1.69 m">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgIPhoneCabinDimensions701169M} />
+            </div>
+          </div>
+          <div className="bg-white h-[270px] overflow-clip relative shrink-0 w-[480.375px]" data-node-id="1621:440" data-name="4 block">
+            <div className="absolute h-[270.268px] left-[-10px] top-0 w-[500.284px]" data-node-id="1621:441" data-name="image 146559">
+              <div aria-hidden className="absolute inset-0 pointer-events-none">
+                <img alt="" className="absolute max-w-none object-cover size-full" src={imgImage146560} />
+                <div className="absolute bg-gradient-to-b from-[#1f212600] from-[61.019%] inset-0 to-[#1f2126b3]" />
+              </div>
+            </div>
+            <div className="absolute h-[90.571px] left-0 top-[179.64px] w-[481.376px]" data-node-id="1621:442" />
+            <div className="-translate-x-1/2 absolute border-[#ffffff4d] border-b-[0.25px] border-solid content-stretch flex items-end justify-between left-[calc(50%+0.01px)] pb-[5.004px] top-[206.66px] w-[471.368px]" data-node-id="1621:443">
+              <p className="[word-break:break-word] font-['Manrope:Regular'] font-normal leading-[0.9] relative shrink-0 text-[20.016px] text-white uppercase whitespace-nowrap" data-node-id="1621:444">
+                Transfer
+              </p>
+            </div>
+            <p className="[word-break:break-word] absolute bottom-[35.44px] font-['Manrope:SemiBold'] font-semibold indent-[34.276756286621094px] leading-[1.5] left-[calc(50%-76.8px)] text-[4.504px] text-white translate-y-full uppercase w-[153.62px]" data-node-id="1621:445">
+              Door-to-door service with a private car waiting on the tarmac. Step off your jet and straight into your ride, with no terminals and no waiting.
+            </p>
+            <div className="absolute content-stretch flex items-center justify-between left-0 p-[5.004px] top-0 w-[481.376px]" data-node-id="1621:446" data-name="Header">
+              <div className="h-[7.508px] relative shrink-0 w-[22.258px]" data-node-id="I1621:446;1027:4819" data-name="Logo">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogo11} />
+              </div>
+              <div className="backdrop-blur-[12.51px] bg-white content-stretch flex gap-[12.51px] h-[11.009px] items-center px-[4.003px] py-[2.002px] relative rounded-[1.001px] shrink-0" data-node-id="I1621:446;1027:4825" data-name="Menu">
+                <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-none relative shrink-0 text-[#313944] text-[4.003px] tracking-[-1%] uppercase whitespace-nowrap" data-node-id="I1621:446;1027:4826">
+                  Menu
+                </p>
+                <div className="relative shrink-0 size-[3.002px]" data-node-id="I1621:446;1027:4827" data-name="Union">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgUnion4} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="bg-[#6c727a] h-[270px] overflow-clip relative shrink-0 w-[124.028px]" data-node-id="1621:494" data-name="04 / PC-24 · The super versatile jet">
+            <div className="absolute h-[278.676px] left-0 top-0 w-[124.028px]" data-node-id="1621:495">
+              <div className="absolute h-[327.9px] left-[-7.36px] top-[-24.81px] w-[193.794px]" data-node-id="1621:496" data-name="PC-24 / cockpit profile">
+                <div aria-hidden className="absolute inset-0 pointer-events-none">
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile} />
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile1} />
+                  <img alt="" className="absolute max-w-none object-bottom size-full" src={imgPc24CockpitProfile2} />
+                </div>
+              </div>
+            </div>
+            <div className="[word-break:break-word] absolute content-stretch flex gap-[5.724px] items-center left-[5.04px] text-white top-[241.48px] uppercase" data-node-id="1621:497">
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[24.17px] tracking-[-4%] whitespace-nowrap" data-node-id="1621:498">
+                PC
+              </p>
+              <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[4.134px] w-[31.166px]" data-node-id="1621:499">
+                <p className="leading-[1.2] mb-0">The super</p>
+                <p className="leading-[1.2] mb-0">versatile</p>
+                <p className="leading-[1.2]">jet</p>
+              </div>
+              <p className="font-['Manrope:Medium'] font-medium leading-none relative shrink-0 text-[24.17px] text-right tracking-[-4%] w-[40.071px]" data-node-id="1621:500">
+                24
+              </p>
+            </div>
+          </div>
+          <div className="h-[230px] relative shrink-0 w-[408.889px]" data-node-id="1621:416" data-name="chiaroscuro">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgChiaroscuro1} />
+          </div>
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col items-center justify-center overflow-clip pb-[120px] px-[24px] relative shrink-0 w-[1920px]" data-node-id="1564:7008" data-name="02 / About AIRON">
+        <p className="[word-break:break-word] font-['Manrope:Medium'] font-medium leading-[0] relative shrink-0 text-[#94a0b1] text-[16px] text-center tracking-[-2%] w-[724px]" data-node-id="1564:7010">
+          <span className="leading-[19px]">
+            AIRON AVIATION
+            <br aria-hidden />
+          </span>
+          <span className="leading-[19px] text-[#006bff]">aironjets.com</span>
+        </p>
+      </div>
+    </div>
+  );
+}
