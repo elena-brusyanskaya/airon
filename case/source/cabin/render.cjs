@@ -1,4 +1,4 @@
-const {fs,sharp,launch,ff}=require('../../../4K/work/common.cjs')
+const {fs,sharp,launch,ff}=require('../../../../4K/work/common.cjs')
 const {spawn}=require('child_process'),{once}=require('events')
 const home='source/cabin/'
 const fps=30,frames=228
@@ -32,7 +32,7 @@ const fps=30,frames=228
  window.renderFrame=i=>{
  active=Math.floor(i/(frames/2))%2
  const t=i%(frames/2)/fps
- c.fillStyle='black';c.fillRect(0,0,1326,840);c.save();c.beginPath();c.roundRect(0,0,1326,840,14.067);c.clip()
+ c.fillStyle='black';c.fillRect(0,0,1326,840);c.save();c.beginPath();c.roundRect(0,0,1326,840,8);c.clip()
  c.fillStyle='#F4F7FA';c.fillRect(0,0,1326,840)
  for(let side=0;side<2;side++){
  const p=smooth((t-.53-.17*side)/(2.59+.1*side))
@@ -44,7 +44,7 @@ const fps=30,frames=228
  return canvas.toDataURL('image/png').split(',')[1]
  }
  },{data,frames,fps})
- await sharp('source/edited6.png').extract({left:0,top:2700,width:3840,height:3626}).flatten().png().toFile(home+'base.png')
+ await sharp('source/edited6.png').extract({left:0,top:2700,width:3840,height:3626}).flatten().composite([{input:Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="3626"><rect x="1244" y="246" width="2676" height="1704" rx="28" fill="black"/></svg>')}]).png().toFile(home+'base.png')
  const writer=spawn(ff,['-v','error','-y','-f','image2pipe','-framerate','30','-vcodec','png','-i','-','-i',home+'base.png','-filter_complex','[1:v]scale=out_color_matrix=bt709,format=yuv420p[bg];[0:v]scale=out_color_matrix=bt709,format=yuv420p[fg];[fg]pad=3840:3626:1256:258[canvas];[bg]format=yuva420p,drawbox=x=1256:y=258:w=2584:h=1680:color=black@0:t=fill:replace=1[mask];[canvas][mask]overlay=0:0:format=yuv420,setsar=1','-c:v','libx264','-crf','13','-preset','veryfast','-threads','6','-pix_fmt','yuv420p','-color_primaries','bt709','-colorspace','bt709','-color_trc','iec61966-2-1','-bsf:v','h264_metadata=colour_primaries=1:transfer_characteristics=13:matrix_coefficients=1','-movflags','+faststart',home+'gallery.mp4'],{stdio:['pipe','ignore','inherit']})
  const done=once(writer,'exit')
  let first

@@ -1,5 +1,5 @@
 const fs=require('fs'), sharp=require('sharp'),{execFileSync}=require('node:child_process')
-const frames=[0,6,12,18,24,35,55,90,150,220,320,370,400,430,460,479]
+const frames=[0,95,108,130,135,141,147,154,164,175,185,195,207,219,233,252]
 execFileSync('./turn',frames.map(String))
 ;(async()=>{
 const overlays=[]

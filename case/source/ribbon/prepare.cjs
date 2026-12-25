@@ -1,7 +1,7 @@
 const sharp=require('sharp'),fs=require('fs')
 ;(async()=>{
  const artwork=await sharp('full.png').removeAlpha().raw().toBuffer()
- const background=Buffer.alloc(3840*1300*3,255)
+ const background=Buffer.alloc(3840*1300*3,Buffer.from([16,19,24]))
  for(let y=810;y<1300;y++)artwork.copy(background,y*3840*3,y*5865*3,(y*5865+3840)*3)
  fs.writeFileSync('base.rgb',background)
  const row=await sharp('row.png').removeAlpha().raw().toBuffer(), track=Buffer.alloc(5875*637*3,255)

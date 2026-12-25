@@ -15,7 +15,8 @@ main .words{background:#fff;font:500 .833333333cqw/ .989583333cqw Manrope,Arial,
 #s02 h2{margin-bottom:1.97916666cqw}
 #s02 p+p{margin-top:.989583333cqw}
 #s02 p.credit{margin-top:1.97916666cqw}
-#s19{text-align:center;padding:0 0 6.25cqw}
+#s19{background:#101318;color:#6facff;text-align:center;padding:0 24px 6.25cqw;font-size:max(16px,1.041666667cqw);line-height:max(19px,.989583333cqw)}
+#s19 p{max-width:724px;margin-inline:auto}
 @container(max-width:1399px){
  main .words{font-size:clamp(13px,1.11cqw,16px);line-height:1.35}
  #s02{height:auto;padding:5.625cqw 0 6.25cqw}

@@ -3,7 +3,7 @@
     "01-cover",
     "AIRON · Private aviation",
     1440,
-    "../Mockups/Cover-Penumbra/AIRON-Penumbra-4K.mp4",
+    "source/tone/01.mp4",
     1.1
   ],
   [
@@ -15,29 +15,29 @@
     "03-home",
     "Your jet awaits",
     1080,
-    "source/hero/home.mp4",
-    8.75
+    "source/tone/03.mp4",
+    11.55
   ],
   [
     "04-navigation",
     "Mobile navigation",
     1080,
-    "../v4/Behance/04-navigation.mp4",
+    "source/tone/04.mp4",
     3.7
   ],
   [
     "05-orbit",
     "Pilatus PC-24 · 3D",
     1080,
-    "../v4/Behance/05-orbit.mp4",
+    "source/tone/05.mp4",
     0.7
   ],
   [
     "06-jets",
     "PC-24 · From mobile to desktop",
     1080,
-    "source/turn/screen-turn.mp4",
-    5.35
+    "source/tone/06.mp4",
+    5.3
   ],
   [
     "07-passengers",
@@ -66,7 +66,7 @@
     "10-chiaroscuro",
     "Chiaroscuro",
     1080,
-    "../v4/Behance/10-chiaroscuro.mp4",
+    "../../v4/Behance/10-chiaroscuro.mp4",
     5.5
   ],
   [
@@ -111,26 +111,26 @@
     "16-booking",
     "Book the flight",
     1080,
-    "../4K/AIRON-v4-MP4/13c Contact · Mobile.mp4",
+    "../../4K/AIRON-v4-MP4/13c Contact · Mobile.mp4",
     0.4
   ],
   [
     "17-geography",
     "Geography · Terminal",
     1080,
-    "../Mockups/Geography-Terminal/AIRON-Geography-Settle-4K.mp4",
+    "../../Mockups/Geography-Terminal/AIRON-Geography-China-Scroll-4K.mp4",
     3.5
   ],
   [
     "18-ribbon",
     "Thanks for watching",
     650,
-    "source/ribbon/square-strip.mp4",
+    "source/tone/18.mp4",
     0
   ],
   [
     "19-airon",
-    "AIRON Aviation",
-    158
+    "aironjets.com",
+    139
   ]
 ]

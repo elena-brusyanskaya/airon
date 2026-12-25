@@ -47,7 +47,7 @@ int main(int argc,char**argv){
  const int count=night?1200:frames;
  for(int frame=0;frame<(argc>1?argc-1:count);frame++){
   double k=(argc>1?atoi(argv[frame+1])%count:frame)*double(frames)/count;
-  double x=k*double(L)/frames;
+  double x=k*(night?L:period())/frames;
   // Reset an insert only as it passes behind the outside of the viewport.
   double a=k<410?k:k-frames,b=k<606?k:k-frames,c=k<829?k:k-frames;
   double mobile=k<245?k+frames:k;

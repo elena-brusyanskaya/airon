@@ -1,4 +1,4 @@
-const {launch,url,fs,sharp}=require('../../4K/work/common.cjs')
+const {launch,url,fs,sharp}=require('../../../4K/work/common.cjs')
 const lines=require('./panels.json')
 ;(async()=>{
 sharp.cache(false);sharp.concurrency(3)

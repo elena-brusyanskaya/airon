@@ -1010,13 +1010,9 @@ export default function V() {
           </div>
         </div>
       </div>
-      <div className="bg-white content-stretch flex flex-col items-center justify-center overflow-clip pb-[120px] px-[24px] relative shrink-0 w-[1920px]" data-node-id="1564:7008" data-name="02 / About AIRON">
-        <p className="[word-break:break-word] font-['Manrope:Medium'] font-medium leading-[0] relative shrink-0 text-[#94a0b1] text-[16px] text-center tracking-[-2%] w-[724px]" data-node-id="1564:7010">
-          <span className="leading-[19px]">
-            AIRON AVIATION
-            <br aria-hidden />
-          </span>
-          <span className="leading-[19px] text-[#006bff]">aironjets.com</span>
+      <div className="bg-[#101318] content-stretch flex flex-col items-center justify-center pb-[120px] px-[24px] relative shrink-0 w-[1920px]" data-node-id="1564:7008" data-name="02 / About AIRON">
+        <p className="[word-break:break-word] font-['Manrope:Medium'] font-medium leading-[19px] relative shrink-0 text-[#6facff] text-[20px] text-center tracking-[-2%] w-[724px]" data-node-id="1564:7010">
+          aironjets.com
         </p>
       </div>
     </div>

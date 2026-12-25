@@ -1,4 +1,4 @@
-const {launch,url,fs,sharp}=require('../../4K/work/common.cjs')
+const {launch,url,fs,sharp}=require('../../../4K/work/common.cjs')
 const panels=require('./panels.json')
 ;(async()=>{
  const browser=await launch()

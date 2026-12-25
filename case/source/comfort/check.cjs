@@ -1,4 +1,4 @@
-const {ff}=require('../../../4K/work/common.cjs'), {execFileSync}=require('child_process'),assert=require('node:assert/strict')
+const {ff}=require('../../../../4K/work/common.cjs'), {execFileSync}=require('child_process'),assert=require('node:assert/strict')
 for (const file of process.argv.slice(2)) {
  const s=file.includes('lite')?.375:1
  for (const [name,t,x] of [['Dining',3.5,1490],['Transition',4.6,1550],['Pets',6.5,3620]]){

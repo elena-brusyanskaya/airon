@@ -6,7 +6,7 @@ echo "$work"
 src=$PWD
 cp *.cpp *.inc *.png *.cjs "$work/"
 export MEDIA="$PWD/$MEDIA"
-sed -e '/^source paths.sh/d' -e "s|../../../4K/|$PWD/../../../4K/|g" decode.sh > "$work/decode.sh"
+sed -e '/^source paths.sh/d' -e "s|../../../../4K/|$PWD/../../../../4K/|g" decode.sh > "$work/decode.sh"
 cd "$work"
 export CLANG_MODULE_CACHE_PATH="$work/cache"
 clang++ -std=c++17 -O3 -ffast-math -fblocks ribbon.cpp -o ribbon
