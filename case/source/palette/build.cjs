@@ -1,5 +1,0 @@
-const fs=require("fs")
-const font=fs.readFileSync('../Manrope.ttf').toString('base64')
-const anim=fs.readFileSync('animation.js','utf8')
-const license=fs.readFileSync('../../Manrope-OFL.txt','utf8')
-fs.writeFileSync('../AIRON-Palette.html',`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AIRON · Manrope</title><style>@font-face{font-family:Airon;font-weight:200 800;src:url(data:font/ttf;base64,${font}) format('truetype')}*{margin:0}body{display:grid;place-items:center;height:100dvh;background:#090b0f}canvas{width:min(100vw,161.4802355dvh);aspect-ratio:1920/1189;display:block;cursor:pointer;outline:none}</style></head><body><canvas aria-label="Палитра AIRON и шрифт Manrope. Нажмите для паузы или воспроизведения" tabindex="0"></canvas><script>${anim}</script><!--${license}--></body></html>`)
