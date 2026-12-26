@@ -1,0 +1,17 @@
+const {launch,url,sharp}=require('../../../4K/work/common.cjs')
+;(async()=>{const b=await launch()
+try{const p=await b.newPage({viewport:{width:1920,height:1080}})
+await p.goto(url('AIRON.html'),{waitUntil:'domcontentloaded'})
+await p.evaluate(()=>document.fonts.ready)
+const rows=await p.evaluate(()=>[...document.querySelectorAll('main>figure')].map(f=>[f.id,f.offsetTop,f.offsetHeight]))
+const expected=[...require('fs').readFileSync('source/figma.xml','utf8').matchAll(/^  <frame [^\n]*? y="(\d+)" width="1920" height="(\d+)"[^>\n]*>/gm)].filter(m=>!m[0].includes('hidden="true"')).map(m=>m.slice(1,3).map(Number))
+if(expected.length!==19||rows.some((r,i)=>r[1]!==expected[i][0]||r[2]!==expected[i][1]))throw Error(JSON.stringify(rows))
+console.log('19 sections aligned')
+for(const id of ['07','08','11b','11c','19']){
+ const y=await p.locator('#s'+id).evaluate(el=>{window.scrollBy(0,el.getBoundingClientRect().top-500);return el.getBoundingClientRect().top})
+ await p.waitForTimeout(850)
+ const screen=await p.screenshot({clip:{x:16,y:Math.round(y)-20,width:16,height:40}})
+ const rgb=await sharp(screen).removeAlpha().raw().toBuffer()
+ console.log(id,Array.from(new Set(Array.from({length:40},(_,i)=>rgb.slice(i*48,i*48+3).toString('hex')))))
+}
+}finally{await b.close()}})()
