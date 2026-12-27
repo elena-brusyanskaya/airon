@@ -18,6 +18,12 @@ for(const row of list){
  const kind=code==='still'?'.jpg':'.mp4'
  for(let [dir,ext] of [['Behance/',kind],['source/lite/','.jpg'],...(kind==='.mp4'?[['Posters/','.jpg'],['source/lite/',kind]]:[])]) copy(prev+dir+src+ext,dir+n+ext)
  if(kind==='.mp4')row[3]=prev+'Behance/'+src+kind
+ if(id==='17'){
+   const geo='../../Mockups/Geography-Terminal/source/uniform-rule/'
+   row[3]=geo+'fixed.mp4'
+   copy(row[3],'Behance/'+n+'.mp4')
+   copy(geo+'lite.mp4','source/lite/'+n+'.mp4')
+ }
  }else if(['05','06','12'].includes(id)){row[3]='../../Mockups/'+code;copy(row[3],'Behance/'+n+'.mp4')}
 }
 save('panels',list)
@@ -30,7 +36,10 @@ await saveStill(fig(9),'09-cabin-mobile')
 const segment=(top,height)=>fig(11).extract({top,height,left:0,width:1920})
 await saveStill(segment(0,606),'11a-comfort')
 await saveStill(segment(1469,2429),'11c-comfort-mobile')
-await segment(606,863).resize(3840).png().toFile('source/service.png')
+// Keep the editorial column only. Scaling the entire still would sample
+// the photo into the white margin below the live video.
+await fig(11).extract({left:0,top:606,width:637,height:863})
+ .resize(1274).extend({right:2566,background:'#fff'}).png().toFile('source/service.png')
 await fig(15).extract({left:960,top:0,width:960,height:1080}).resize(1920).png().toFile('source/brand.png')
 const base='../../Mockups/AIRON-Curves-Square/source/'
 copy(base+'AIRON-Curves.svg','source/AIRON-Curves.svg')
